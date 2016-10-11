@@ -15,6 +15,7 @@
 1. This process uses the same method documented [here](https://github.com/patternfly/patternfly-design/wiki/Contribution-Workflow)
 1. When prompted to push your changes, instead of checking the box by `master`, check the box by your new branch. If the corresponding remote branch does not already exist, it will be automatically created when you check the box.
 ![Committing changes](img/branches4.png)
+
 1. You should see that your new branch is up to date, and has been added to your list of remotes.
 ![Committing changes](img/branches5.png)
 
@@ -32,9 +33,12 @@
 
 ### Delete your temporary branch
 **Do this only when your pull request has been merged and you are finished with your feature branch**
+
 1. Right click on the local version of your temporary branch and select `Delete <name_of_feature_branch>`.
 ![Committing changes](img/branches8.png)
+
 1. Check the box by `Delete remote branch` and click `OK`
 ![Committing changes](img/branches9.png)
+
 1. Click `OK` again to confirm the deletion.
 ![Committing changes](img/branches10.png)
