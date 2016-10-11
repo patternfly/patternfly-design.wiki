@@ -43,4 +43,4 @@ We recommend using Atom to edit .md files. You can reference the GitHub Markdown
 1. Click `Create a Pull Request`, add a comment if relevant.
 ![Creating a new pull request](img/workflow11.png)
 
-#### If you are comfortable with this process and want to work on multiple features simultaneously, [Read the multiple branches guide here](Multiple-Branches.md).
+#### If you are comfortable with this process and want to work on multiple features simultaneously, [Read the multiple branches guide here](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches).

@@ -1,5 +1,5 @@
 ## Set up your environment (do this part once)
-#### [For a visual diagram of this process, click here](Setup-Diagram.md)
+#### [For a visual diagram of this process, click here](https://github.com/patternfly/patternfly-design/wiki/Setup-Diagram)
 
 ### GitHub
 1. First, you will need to register for an account on [GitHub](https://www.github.com) or sign in.
@@ -31,4 +31,4 @@
 ![Fetching in SourceTree](img/setup9.png)
 
 #### You ready to start making contributions!
-#### [Read the contribution workflow guide here](Contribution-Workflow.md)
+#### [Read the contribution workflow guide here](https://github.com/patternfly/patternfly-design/wiki/Contribution-Workflow)

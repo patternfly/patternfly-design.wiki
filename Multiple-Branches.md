@@ -1,5 +1,5 @@
 ## Working with multiple branches (This is very useful if you want to work on multiple features at once)
-#### [For a visual diagram of this process, click here](Branching-Diagram.md)
+#### [For a visual diagram of this process, click here](https://github.com/patternfly/patternfly-design/wiki/Branching-Diagram)
 
 ### Create your new branch
 1. Click the branch button.
@@ -12,14 +12,14 @@
 ![Committing changes](img/branches3.png)
 
 ### Commit and push your changes
-1. This process uses the same method documented [here](Contribution-Workflow.md)
+1. This process uses the same method documented [here](https://github.com/patternfly/patternfly-design/wiki/Contribution-Workflow)
 1. When prompted to push your changes, instead of checking the box by `master`, check the box by your new branch. If the corresponding remote branch does not already exist, it will be automatically created when you check the box.
 ![Committing changes](img/branches4.png)
 1. You should see that your new branch is up to date, and has been added to your list of remotes.
 ![Committing changes](img/branches5.png)
 
 ### Create a pull request
-1. This process uses the same method documented [here](Contribution-Workflow.md)
+1. This process uses the same method documented [here](https://github.com/patternfly/patternfly-design/wiki/Contribution-Workflow)
 1. When prompted to select the local and remote repositories to use in the pull request, make sure that your feature branch is selected for both fields instead of master.
 
 ### Sync the changes to your master branch
