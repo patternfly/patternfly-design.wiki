@@ -35,8 +35,10 @@ We recommend using Atom to edit .md files. You can reference the GitHub Markdown
 ### Create a Pull Request (submit your changes to Patternfly)
 1. Go to `Repository > Create Pull Request`
 ![Creating a new pull request](img/workflow9.png)
+
 1. Ensure that the `Submit Via remote` field is set to `origin` and that the other two fields are set to `master`.
 ![Creating a new pull request](img/workflow10.png)
+
 1. Click Create Pull Request on Web. SourceTree will open a browser window on GitHub for you.
 1. Click `Create a Pull Request`, add a comment if relevant.
 ![Creating a new pull request](img/workflow11.png)
