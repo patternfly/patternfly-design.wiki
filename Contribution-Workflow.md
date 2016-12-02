@@ -11,6 +11,7 @@
 
 ### Create or update the pattern
 We recommend using Atom to edit .md files. You can reference the GitHub Markdown files for help formatting.
+
 1. Use Finder to open up your patternfly-design folder
 1. Locate the folder for the pattern you hope to edit under pattern-library
   - If the folder does not exist, copy the pattern-template folder, paste it in the relevant location, and rename it
