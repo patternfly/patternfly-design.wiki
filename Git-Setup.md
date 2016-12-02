@@ -11,12 +11,12 @@
 
 ### SourceTree
 1. [Download SourceTree](https://www.sourcetreeapp.com)
-1. Open the SourceTree App (create an account if necessary or sign in with google using your Red Hat email. Your Jira accout will not work)
-1. On the Connect an account page, select GitHub and sign in with your github credentials, then click `Continue`
+1. Open the SourceTree App (create an account if necessary or sign in with google. Your Jira account will not work)
+1. On the Connect an account page, select GitHub and sign in with your GitHub credentials, then click `Continue`
 ![Signing into Github from SourceTree](img/setup2.png)
 
 1. On the Clone a repository page, scroll until you see the line named `<yourgithubusername>/patternfly-design` and select it.
-1. In the Destination field, type or browse for the folder in which you would like to store your local copy of patternfly-design. Next, Click `Clone`.
+1. In the Destination field, type or browse for the folder in which you would like to store your local copy of patternfly-design. Next, click `Clone`.
 ![Cloning a repository in SourceTree](img/setup5.png)
 
 1. SourceTree will present you with a list of your repositories. Make sure you are on the `Local` tab and double click on your patternfly-design repository.
@@ -24,11 +24,11 @@
 
 1. Go to `Repository > Add Remote`
 ![Adding a remote repository](img/setup7.png)
-  - Name it `upstream` (Make sure to use lowercase) and paste in the URL `https://github.com/patternfly/patternfly-design.git`
-  - Note: Upstream is the main repository and origin is your fork
+  - Name it `upstream` (make sure to use lowercase) and paste in the URL `https://github.com/patternfly/patternfly-design.git`
+  - Note: `upstream` is the main repository and `origin` is your personal fork
 ![Adding a remote repository](img/setup8.png)
-1. Click on the `Fetch` button then click `OK`
+1. Click on the `Fetch` button, then click `OK`
 ![Fetching in SourceTree](img/setup9.png)
 
-#### You ready to start making contributions!
+#### You're ready to start making contributions!
 #### [Read the contribution workflow guide here](https://github.com/patternfly/patternfly-design/wiki/Contribution-Workflow)

@@ -2,7 +2,7 @@ How to contribute to patternfly-design
 ===
 Hello, we are glad you’re here! We need contributors to help PatternFly improve and grow. While code contributions are important, there are many ways that you can get involved and help out.
 
-This page contains some tips and guidelines for contributing to PatternFly. These are just guidelines, not rules. Use your best judgment and feel free to propose changes to this document in a pull request.
+This page contains some tips and guidelines for contributing to PatternFly. These are just guidelines, not rules; use your best judgment.
 
 Getting Started
 ---
@@ -29,14 +29,14 @@ Once your design proposal is ready for review, send a [pull request (PR)](https:
 
 Contribution guides
 ---
-If you don’t know how to send a PR using GitHub, don’t worry! We are aware that GitHub was created by and for developers. That’s why we’ve created guides to get you up and running. If you need additional help, contact us.
+If you don’t know how to send a PR using GitHub, don’t worry! We are aware that GitHub was created by and for developers. That’s why we’ve created guides to get you up and running. If you need additional help, [contact us](https://www.patternfly.org/get-started/contribute/#contact-us).
 
 - [Setting up your contribution environment](https://github.com/patternfly/patternfly-design/wiki/Git-Setup)
-  - [Setup Diagram](https://github.com/patternfly/patternfly-design/wiki/Setup-Diagram)
+  - [Setup diagram](https://github.com/patternfly/patternfly-design/wiki/Setup-Diagram)
 - [Contribution workflow](https://github.com/patternfly/patternfly-design/wiki/Contribution-Workflow)
-  - [Contribution Diagram](https://github.com/patternfly/patternfly-design/wiki/Contribution-Diagram)
+  - [Contribution diagram](https://github.com/patternfly/patternfly-design/wiki/Contribution-Diagram)
 - [Working with multiple branches](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches)
-  - [Branching Diagram](https://github.com/patternfly/patternfly-design/wiki/Branching-Diagram)
+  - [Branching diagram](https://github.com/patternfly/patternfly-design/wiki/Branching-Diagram)
 
 
 File Structure
