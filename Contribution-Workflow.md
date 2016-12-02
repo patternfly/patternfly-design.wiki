@@ -2,10 +2,12 @@
 
 ### Get up to date
 1. Make sure that your local repository is selected, and click `Pull`
-![Pulling in SourceTree](img/workflow1.png)
+
+  ![Pulling in SourceTree](img/workflow1.png)
 
 1. A modal will pop up. Where is says, `Pull from repository`, select `upstream` from the drop down menu. Where it says `Remote branch to pull:` select `master` from the drop down menu. Check the box that says `Rebase instead of merge`
-![Pulling in SourceTree](img/workflow2.png)
+
+  ![Pulling in SourceTree](img/workflow2.png)
 
 ### Create or update the pattern
 We recommend using Atom to edit .md files. You can reference the GitHub Markdown files for help formatting.
@@ -16,31 +18,39 @@ We recommend using Atom to edit .md files. You can reference the GitHub Markdown
 
 ### Commit (save) your changes
 1. Click on the `Commit` button in the toolbar
-![Committing changes](img/workflow3.png)
+
+  ![Committing changes](img/workflow3.png)
 
 1. Check the boxes next to any files that you wish to include (checking `Unstaged files` will automatically move them all over) They will move from `Unstaged files` into `Staged files`
-![Staging files](img/workflow5.png)
+
+  ![Staging files](img/workflow5.png)
 
 1. Add a description (usually 55 characters or fewer) of your edits.
 1. Click `Commit`
 1. Click `Push`
-![Pushing changes](img/workflow6.png)
+
+  ![Pushing changes](img/workflow6.png)
 
 1. A modal will pop up, make sure `origin` is selected where it says `Push to repository` and select the branch you wish to push then click `OK`
-![Selecting a branch to push to](img/workflow7.png)
+
+  ![Selecting a branch to push to](img/workflow7.png)
 
 1. You should then see that your local and remote (origin) repos are synchronized.
-![Local and origin branches synchronized on the same commit](img/workflow8.png)
+
+  ![Local and origin branches synchronized on the same commit](img/workflow8.png)
 
 ### Create a Pull Request (submit your changes to Patternfly)
 1. Go to `Repository > Create Pull Request`
-![Creating a new pull request](img/workflow9.png)
+
+  ![Creating a new pull request](img/workflow9.png)
 
 1. Ensure that the `Submit Via remote` field is set to `origin` and that the other two fields are set to `master`.
-![Creating a new pull request](img/workflow10.png)
+
+  ![Creating a new pull request](img/workflow10.png)
 
 1. Click Create Pull Request on Web. SourceTree will open a browser window on GitHub for you.
 1. Click `Create a Pull Request`, add a comment if relevant.
-![Creating a new pull request](img/workflow11.png)
+
+  ![Creating a new pull request](img/workflow11.png)
 
 #### If you are comfortable with this process and want to work on multiple features simultaneously, [Read the multiple branches guide here](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches).
