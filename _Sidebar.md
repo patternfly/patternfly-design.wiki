@@ -13,4 +13,3 @@
 **Advanced Techniques**
 * [[Multiple Branches]]
   * [[Branching Diagram]]
-  * [[https://github.com/patternfly/patternfly-design/wiki/img/branching-diagram.png]]
