@@ -1,5 +1,3 @@
-# Terminology
-
 This is a list of common, Git-specific terms and how they apply to the PatternFly contribution process. *Other organizations may not use these terms in exactly the same way.*
 
 **Repository:** A special Git-enabled folder that can save and restore different versions of itself.
