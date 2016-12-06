@@ -6,7 +6,7 @@
   * [[Setup Diagram]]
 
 **Contributing**
-* [[Contribution Guide]]
+* [[Contribution Workflow]]
   * [[Contribution Diagram]]
 
 **Advanced Techniques**
