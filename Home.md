@@ -91,5 +91,36 @@ Files in this repository adhere to the following file structure
 ...
 ```
 
+```
+├── pattern-library
+│   └── <category-name>
+│       └── <pattern-name>
+│           ├── discovery
+│           │   ├── documents
+│           │   │   ├── ...
+│           │   │   └── ...
+│           │   ├── img
+│           │   │   ├── pattern-name-details.png
+│           │   │   └── pattern-name-more-details.png
+│           │   └── discovery.md
+│           ├── design
+│           │   ├── documents
+│           │   │   ├── ...
+│           │   │   └── ...
+│           │   ├── img
+│           │   │   ├── ...
+│           │   │   └── ...
+│           │   ├── design.md
+│           │   └── overview.md
+│           ├── usability-testing
+│           │   ├── documents
+│           │   │   ├── ...
+│           │   │   └── ...
+│           │   └── usability-testing.md
+│           └── site.md
+
+...
+```
+
 All folder and markdown file names should be in lower case with dashes in place of spaces.
 Image file names should include the name of the pattern and, if possible, the defining feature of the image. Most importantly, however is that the name is descriptive and not something like "image13copy.png"
