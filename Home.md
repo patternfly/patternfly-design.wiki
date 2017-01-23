@@ -40,44 +40,27 @@ If you don’t know how to send a PR using GitHub, don’t worry! We are aware t
 File Structure
 ---
 Files in this repository adhere to the following file structure
-*Note: Items not ending in a file extension are folder names*
-
-- pattern-library
-  - category
-    - pattern-name
-      - discovery
-        - documents
-        - img
-          - pattern-name-details.png
-          - pattern-name-more-details.png
-        - discovery.md
-      - design
-        - documents
-        - img
-        - design.md
-        - overview.md
-      - usability-testing
-        - documents
-        - usability-testing.md
 
 ```
 ├── pattern-library
-│   └── <category-name>
-│       └── <pattern-name>
+│   └── {category-name}
+│       └── {pattern-name}
 │           ├── discovery
 │           │   ├── documents
 │           │   │   ├── ...
 │           │   │   └── ...
 │           │   ├── img
-│           │   │   ├── pattern-name-details.png
-│           │   │   └── pattern-name-more-details.png
+│           │   │   ├── {pattern-name}-{variation-name}.png
+│           │   │   ├── {pattern-name}-{variation-name}-callout.png
+│           │   │   └── ...
 │           │   └── discovery.md
 │           ├── design
 │           │   ├── documents
 │           │   │   ├── ...
 │           │   │   └── ...
 │           │   ├── img
-│           │   │   ├── ...
+│           │   │   ├── {pattern-name}-{variation-name}.png
+│           │   │   ├── {pattern-name}-{variation-name}-callout.png
 │           │   │   └── ...
 │           │   ├── design.md
 │           │   └── overview.md
