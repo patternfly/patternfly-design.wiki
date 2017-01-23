@@ -92,7 +92,6 @@ code: false
 Code samples can be added by changing the `code: false` to `code: true` (or simply deleting the line) and adding the following optional headers:
 
 ```
-...
 code_html: false OR path/to/code.md
 code_angular: false OR /path/to/patternfly.component.html
 url-js-extra: ['path/to/script.js']
