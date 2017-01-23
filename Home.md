@@ -82,8 +82,8 @@ Pages are posted to the site by adding a *site.md* file.  For new patterns, with
 
 ```
 layout: page-pattern
-overview: path/to/overview.md
-design: path/to/design.md
+overview: pattern-library/{category-name}/{pattern-name}/design/overview.md
+design: pattern-library/{category-name}/{pattern-name}/design/design.md
 code: false
 ```
 
