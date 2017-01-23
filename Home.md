@@ -71,7 +71,7 @@ Files in this repository adhere to the following file structure
 │   │   │   │   ├── img
 │   │   │   │   │   ├── pattern-name-details.png
 │   │   │   │   │   └── pattern-name-more-details.png
-│   │   │   │   ├── discovery.md
+│   │   │   │   └── discovery.md
 │   │   │   ├── design
 │   │   │   │   ├── documents
 │   │   │   │   │   ├── ...
