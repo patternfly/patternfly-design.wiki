@@ -80,7 +80,7 @@ Image file names should include the name of the pattern and, if possible, the de
 ### Posting to the site
 Pages are posted to the site by adding a *site.md* file.  For new patterns, without any code samples, the *site.md* file looks like:
 
----
+```
 layout: page-pattern
 overview: path/to/overview.md
 design: path/to/design.md
