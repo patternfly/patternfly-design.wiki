@@ -81,16 +81,30 @@ Image file names should include the name of the pattern and, if possible, the de
 Pages are posted to the site by adding a *site.md* file.  For new patterns, without any code samples, the *site.md* file looks like:
 
 ```
+---
 layout: page-pattern
 overview: pattern-library/{category-name}/{pattern-name}/design/overview.md
 design: pattern-library/{category-name}/{pattern-name}/design/design.md
 code: false
+---
 ```
 
 Code samples can be added by changing the `code: false` to `code: true` (or simply deleting the line) and adding the following optional headers:
 
 ```
+...
 code_html: false OR path/to/code.md
 code_angular: false OR /path/to/patternfly.component.html
 url-js-extra: ['path/to/script.js']
+---
+```
+
+For example, here is the *site.md* file for the masthead pattern:
+```
+---
+layout: page-pattern
+overview: pattern-library/application-framework/masthead/design/overview.md
+design: pattern-library/application-framework/masthead/design/design.md
+code: false
+---
 ```
