@@ -76,3 +76,21 @@ Files in this repository adhere to the following file structure
 
 All folder and markdown file names should be in lower case with dashes in place of spaces.
 Image file names should include the name of the pattern and, if possible, the defining feature of the image. Most importantly, however is that the name is descriptive and not something like "image13copy.png"
+
+### Posting to the site
+Pages are posted to the site by adding a *site.md* file.  For new patterns, without any code samples, the *site.md* file looks like:
+
+---
+layout: page-pattern
+overview: path/to/overview.md
+design: path/to/design.md
+code: false
+```
+
+Code samples can be added by changing the `code: false` to `code: true` (or simply deleting the line) and adding the following optional headers:
+
+```
+code_html: false OR path/to/code.md
+code_angular: false OR /path/to/patternfly.component.html
+url-js-extra: ['path/to/script.js']
+```
