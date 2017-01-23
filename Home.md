@@ -62,37 +62,6 @@ Files in this repository adhere to the following file structure
 
 ```
 ├── pattern-library
-│   ├── <category-name>
-│   │   ├── <pattern-name>
-│   │   │   ├── discovery
-│   │   │   │   ├── documents
-│   │   │   │   │   ├── ...
-│   │   │   │   │   └── ...
-│   │   │   │   ├── img
-│   │   │   │   │   ├── pattern-name-details.png
-│   │   │   │   │   └── pattern-name-more-details.png
-│   │   │   │   └── discovery.md
-│   │   │   ├── design
-│   │   │   │   ├── documents
-│   │   │   │   │   ├── ...
-│   │   │   │   │   └── ...
-│   │   │   │   ├── img
-│   │   │   │   │   ├── ...
-│   │   │   │   │   └── ...
-│   │   │   │   ├── design.md
-│   │   │   │   └── overview.md
-│   │   │   ├── usability-testing
-│   │   │   │   ├── documents
-│   │   │   │   │   ├── ...
-│   │   │   │   │   └── ...
-│   │   │   │   └── usability-testing.md
-│   │   │   └── site.md
-
-...
-```
-
-```
-├── pattern-library
 │   └── <category-name>
 │       └── <pattern-name>
 │           ├── discovery
