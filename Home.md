@@ -62,8 +62,8 @@ Files in this repository adhere to the following file structure
 
 ```
 ├── pattern-library
-│   ├── *category*
-│   │   ├── *pattern-name*
+│   ├── <category-name>
+│   │   ├── <pattern-name>
 │   │   │   ├── discovery
 │   │   │   │   ├── documents
 │   │   │   │   │   ├── ...
