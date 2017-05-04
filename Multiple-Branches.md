@@ -1,4 +1,4 @@
-##(This is necessary if you want to work on multiple features at once)
+### (This is necessary if you want to work on multiple features at once)
 #### [For a visual diagram of this process, click here](https://github.com/patternfly/patternfly-design/wiki/Branching-Diagram)
 
 ### Create your new branch
