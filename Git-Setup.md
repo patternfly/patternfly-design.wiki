@@ -1,4 +1,4 @@
-## (do this part once)
+### (do this part once)
 #### [For a visual diagram of this process, click here](https://github.com/patternfly/patternfly-design/wiki/Setup-Diagram)
 
 ### GitHub
