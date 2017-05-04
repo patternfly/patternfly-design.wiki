@@ -1,4 +1,4 @@
-##(do this whenever want to add or edit something)
+### (do this whenever want to add or edit something)
 
 ### Get up to date
 1. Make sure that your local repository is selected, and click `Pull`
