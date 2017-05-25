@@ -1,4 +1,4 @@
-* [[Get Started]]
+* [[Home]]
 * [[Terminology]]
 
 **First Time Setup**
