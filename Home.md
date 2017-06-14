@@ -117,3 +117,13 @@ design: pattern-library/application-framework/masthead/design/design.md
 code: false
 ---
 ```
+
+#### Linking pattern implementations
+
+Pattern implementations ca be linked to from the [design/status](www.patternfly.org/patternfly-design/status) page by adding the url to the YAML front matter of the site.md file using the `impl_*` prefix:
+
+```
+...
+impl_html: https://rawgit.com/patternfly/patternfly/master-dist/dist/tests/...
+impl_angular: https://www.patternfly.org/angular-patternfly/#/api/...
+```
