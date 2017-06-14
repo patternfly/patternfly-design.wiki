@@ -120,7 +120,7 @@ code: false
 
 #### Linking pattern implementations
 
-Pattern implementations ca be linked to from the [design/status](www.patternfly.org/patternfly-design/status) page by adding the url to the YAML front matter of the site.md file using the `impl_*` prefix:
+Pattern implementations can be linked to on the [design/status](www.patternfly.org/patternfly-design/status) page by adding the url to the YAML front matter of the site.md file using the `impl_*` prefix:
 
 ```
 ...
