@@ -1,4 +1,4 @@
-### (do this part once)
+Setting up the GitHub environment, for patternfly-design, is something you should only need to do once. 
 #### [For a visual diagram of this process, click here](https://github.com/patternfly/patternfly-design/wiki/Setup-Diagram)
 
 ### GitHub
