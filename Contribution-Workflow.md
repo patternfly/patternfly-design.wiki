@@ -8,7 +8,7 @@ The first thing you should always do, when adding something new or adding change
 
   ![Pulling in SourceTree](img/workflow1.png)
 
-1. A modal will pop up. Where is says, `Pull from repository`, select `upstream` from the drop down menu. Where it says `Remote branch to pull:` select `master` from the drop down menu. Check the box that says `Rebase instead of merge`
+1. A modal will pop up. Where it says, `Pull from repository`, select `upstream` from the drop down menu. Where it says `Remote branch to pull:` select `master` from the drop down menu. Check the box that says `Rebase instead of merge`
 
   ![Pulling in SourceTree](img/workflow2.png)
 
