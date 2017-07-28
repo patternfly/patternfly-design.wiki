@@ -1,6 +1,8 @@
 Hello, we are glad you’re here! We need contributors to help PatternFly improve and grow. There are many ways to participate in the PatternFly community, from design concepts and ideas to code and research!
 
-This page contains some tips and guidelines for contributing to PatternFly. These are just guidelines, not rules; use your best judgment.
+This page contains some tips and guidelines for contributing to PatternFly. These are just guidelines, not rules; use your best judgment and take a minute to review our Code of Conduct:
+
+PatternFly adheres to the [Contributor Covenant Code of Conduct](http://contributor-covenant.org). As a PatternFly community member, you are expected to uphold this code of conduct, whether that be attending a community meeting, replying to the mailing list or contributing.
 
 Ways to Contribute
 ---
@@ -35,12 +37,6 @@ Whether you are making a change to an existing pattern or adding a new one, you 
 ### Perform a Usability Test
 
 Usability testing is essential to the practice of user experience design. Within the PatternFly project, our goal is to base design recommendations on empirical data. A good way to get started as a design contributor for PatternFly is to offer to conduct a usability test of existing content. If you are interested in performing usability testing, please contact us on the mailing list (patternfly@redhat.com) and we will make some suggestions on where to start.
-
-### Read Our Code Of Conduct
-
-PatternFly adheres to the [Contributor Covenant Code of Conduct](http://contributor-covenant.org). As a PatternFly community member, you are expected to uphold this code of conduct, whether that be attending a community meeting, replying to the mailing list or contributing.
-
-
 
 
 GitHub Contribution Guide
