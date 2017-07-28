@@ -1,6 +1,9 @@
-### (do this whenever want to add or edit something)
+###Let's get started!
 
 ### Get up to date
+
+The first thing you should always do, when adding something new or adding changes to an existing design, is make sure all of the files you are working with are up to date.
+
 1. Make sure that your local repository is selected, and click `Pull`
 
   ![Pulling in SourceTree](img/workflow1.png)
