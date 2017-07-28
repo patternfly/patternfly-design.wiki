@@ -15,6 +15,9 @@ Setting up the GitHub environment, for PatternFly, is something you should only 
 
   ![Creating a fork on GitHub](img/setup1.png)
 
+Great, you should now be ready to use GitHub with the PatternFly-Design repo!
+
+
 ## Setting up SourceTree
 Setting up the SourceTree environment, for use with the PatternFly-Design file repository (or repo), in GitHub, is something you should only need to do once.
 
