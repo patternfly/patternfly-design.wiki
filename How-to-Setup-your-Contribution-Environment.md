@@ -15,7 +15,7 @@ Setting up the GitHub environment, for PatternFly, is something you should only 
 
   ![Creating a fork on GitHub](img/setup1.png)
 
-Great, you should now be ready to use GitHub with the PatternFly-Design repo!
+>Great, you should now be ready to use GitHub with the PatternFly-Design repo!
 
 
 
