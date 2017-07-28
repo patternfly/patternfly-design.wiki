@@ -1,8 +1,8 @@
 * [[Home]]
 * [[Terminology]]
 
-**First Time Setup**
-* [[Setup your Contribution Environment]]
+**First Time Setup for Contributions**
+* [[Setup your Environment]]
   * [[Setup Diagram]]
 
 
