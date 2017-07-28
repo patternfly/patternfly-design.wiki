@@ -13,7 +13,7 @@ Setting up the GitHub environment, for PatternFly, is something you should only 
 
 ### SourceTree
 1. [Download SourceTree](https://www.sourcetreeapp.com)
-1. Open the SourceTree App (create an account if necessary or sign in with google. Your Jira account will not work)
+1. Open the SourceTree App (create an account if necessary or sign in with, or create a Google account. Your Jira account will not work)
 1. On the Connect an account page, select GitHub and sign in with your GitHub credentials, then click `Continue`
 
   ![Signing into Github from SourceTree](img/setup2.png)
