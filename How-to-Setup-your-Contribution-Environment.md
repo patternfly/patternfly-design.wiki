@@ -1,4 +1,4 @@
-GIT SET UP
+### Set up Git
 
 Setting up the GitHub environment, for PatternFly, is something you should only need to do one time. 
 #### [For a visual diagram of this process, click here](https://github.com/patternfly/patternfly-design/wiki/Setup-Diagram)
