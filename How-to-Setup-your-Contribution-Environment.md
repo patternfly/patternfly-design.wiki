@@ -14,8 +14,8 @@ Setting up the GitHub environment, for PatternFly, is something you should only 
 Setting up the SourceTree environment, for use with the PatternFly-Design file repository (or repo), in GitHub, is something you should only need to do once.
 
 1. [Download SourceTree](https://www.sourcetreeapp.com)
-1. Open the SourceTree App (create an account if necessary or sign in with, or create a Google account. Your Jira account will not work)
-1. On the Connect an account page, select GitHub and sign in with your GitHub credentials, then click `Continue`
+1. Open the SourceTree App (create an account if necessary or sign in with, or create a Google account. Your JIRA account will not work.)
+1. On the Connect an account page, select GitHub and sign in with your GitHub or Google credentials, then click `Continue`
 
   ![Signing into Github from SourceTree](img/setup2.png)
 
