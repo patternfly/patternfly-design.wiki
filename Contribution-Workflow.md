@@ -2,7 +2,7 @@
 
 ### Always make sure the you have the latest files to work with
 
-The first thing you should always do, when adding something new or adding changes to an existing design, is make sure all of the files you are working with are up to date.
+The first thing you should always do, when contributing a new pattern, or making changes to an existing pattern, is to make sure all of the files you are working with are up to date.
 
 1. Make sure that your local repository is selected, and click `Pull`
 
