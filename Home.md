@@ -7,7 +7,7 @@ Ways to Contribute
 There are many ways you can contribute to PatternFly design. You don't need to have years of expertise to make a contribution, just a desire to learn about design and become part of a community of designers and developers working top create a better experience for enterprise users.
 
 If you are new to GitHub and the contribution process, we've provided an overview, of some of the base GitHub lingo, to help you get started,
-[GitHub Lingo](https://github.com/patternfly/patternfly-design/wiki/Terminology)
+[Terminology](https://github.com/patternfly/patternfly-design/wiki/Terminology)
 
 ### Report Bugs
 
