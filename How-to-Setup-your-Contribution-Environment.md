@@ -1,6 +1,6 @@
 ### Setup GitHub
 
-Setting up the GitHub environment, for PatternFly, is something you should only need to do one time. 
+Setting up the GitHub environment, for PatternFly, is something you should only need to do once. 
 #### [For a visual diagram of this process, click here](https://github.com/patternfly/patternfly-design/wiki/Setup-Diagram)
 
 1. First, you will need to register for an account on [GitHub](https://www.github.com) or sign in.
