@@ -1,4 +1,4 @@
-Hello, we are glad you’re here! We need contributors to help PatternFly improve and grow. While code contributions are important, there are many ways that you can get involved and help out.
+Hello, we are glad you’re here! We need contributors to help PatternFly improve and grow. There are many ways to participate in the PatternFly community, from design concepts and ideas to code and research!
 
 This page contains some tips and guidelines for contributing to PatternFly. These are just guidelines, not rules; use your best judgment.
 
