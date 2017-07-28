@@ -11,7 +11,7 @@ Setting up the GitHub environment, for PatternFly, is something you should only 
 ### Let's get Started
 
 1. Click on `Fork` in the top right
-  - If it asks `Where should we fork this repository?`, you will want to fork it to your personal GitHub account, for example; `<yourgithubusername>/patternfly-design`
+  - If it asks `Where should we fork this repository?`, you will want to fork it to your personal GitHub account, for example; `<yourgithubusername>/patternfly-design`.
 
   ![Creating a fork on GitHub](img/setup1.png)
 
