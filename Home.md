@@ -44,7 +44,7 @@ GitHub Contribution Guide
 ---
 If you don’t know how to send a PR using GitHub, don’t worry! We are aware that GitHub was created by and for developers. That’s why we’ve created guides to get you up and running. If you need additional help, [contact us](https://www.patternfly.org/get-started/contribute/#contact-us).
 
-- [Setting up your Contribution Environment](https://github.com/patternfly/patternfly-design/wiki/Git-Setup)
+- [How to setup your Contribution Environment](https://github.com/patternfly/patternfly-design/wiki/Git-Setup)
   - [Setup diagram](https://github.com/patternfly/patternfly-design/wiki/Setup-Diagram)
 - [How to Submit a Contribution](https://github.com/patternfly/patternfly-design/wiki/Contribution-Workflow)
   - [Contribution diagram](https://github.com/patternfly/patternfly-design/wiki/Contribution-Diagram)
