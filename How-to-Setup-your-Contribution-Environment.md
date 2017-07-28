@@ -20,13 +20,11 @@ Connect an Account:
 
   ![Signing into Github from SourceTree](img/setup2.png)
 
-Copy the PatternFly-Design files to your desktop
+Create a copy of the PatternFly-Design repo to your desktop
 1. On the Clone a repository page, scroll until you see the line named `<yourgithubusername>/patternfly-design` and select it.
 1. In the Destination field, type or browse for the desktop folder, in which you would like to store your local copy of patternfly-design. (This will create a local copy of the patternfly-design assets, on your desktop.) Next, click `Clone`.
 
   ![Cloning a repository in SourceTree](img/setup5.png)
-
-Choose PatternFly
 
 1. SourceTree will present you with a list of your repositories. Make sure you are on the `Local` tab, in the upper left corner, and double click on your patternfly-design repository, located in the list.
 
@@ -36,7 +34,7 @@ Choose PatternFly
 
   ![Adding a remote repository](img/setup7.png)
   - Name it `upstream` (make sure to use lowercase) and paste in the URL `https://github.com/patternfly/patternfly-design.git`
-  - Note: `upstream` is the main repository and `origin` is your personal fork
+  - Note: `upstream` is the main repository and `origin` is your personal fork, or copy of the repository.
 
   ![Adding a remote repository](img/setup8.png)
 
