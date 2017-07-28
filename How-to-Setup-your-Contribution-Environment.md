@@ -43,4 +43,4 @@ Create a copy of the PatternFly-Design repo to your desktop
   ![Fetching in SourceTree](img/setup9.png)
 
 #### You're ready to start making contributions!
-#### [Read how to make a contribution here](https://github.com/patternfly/patternfly-design/wiki/How to Submit a Contribution)
+#### [Read how to make a contribution here](https://github.com/patternfly/patternfly-design/wiki/How-to-Submit-a-Contribution)
