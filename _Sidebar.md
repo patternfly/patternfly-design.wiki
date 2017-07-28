@@ -2,7 +2,7 @@
 * [[Terminology]]
 
 **First Time Setup**
-* [[Git Setup]]
+* [[Setup your Contribution Environment]]
   * [[Setup Diagram]]
 
 
