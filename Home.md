@@ -46,7 +46,7 @@ If you don’t know how to send a PR using GitHub, don’t worry! We are aware t
 
 - [Setting up your contribution environment](https://github.com/patternfly/patternfly-design/wiki/Git-Setup)
   - [Setup diagram](https://github.com/patternfly/patternfly-design/wiki/Setup-Diagram)
-- [Contribution workflow](https://github.com/patternfly/patternfly-design/wiki/Contribution-Workflow)
+- [How to Submit a Contribution](https://github.com/patternfly/patternfly-design/wiki/Contribution-Workflow)
   - [Contribution diagram](https://github.com/patternfly/patternfly-design/wiki/Contribution-Diagram)
 - [Working with multiple branches](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches)
   - [Branching diagram](https://github.com/patternfly/patternfly-design/wiki/Branching-Diagram)
