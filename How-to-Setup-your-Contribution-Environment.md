@@ -26,6 +26,8 @@ Copy the PatternFly-Design files to your desktop
 
   ![Cloning a repository in SourceTree](img/setup5.png)
 
+Choose PatternFly
+
 1. SourceTree will present you with a list of your repositories. Make sure you are on the `Local` tab and double click on your patternfly-design repository.
 
   ![Viewing a local repository](img/setup6.png)
