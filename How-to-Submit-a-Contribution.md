@@ -46,11 +46,11 @@ This send your committed changes to the remote PatternFly-Design repo, so that o
 
   ![Pushing changes](img/workflow6.png)
 
-1. A modal will pop up, make sure `origin` is selected where it says `Push to repository` and select the branch you wish to push then click `OK`
+2. A modal will pop up, make sure `origin` is selected where it says `Push to repository` and select the branch you wish to push then click `OK`
 
   ![Selecting a branch to push to](img/workflow7.png)
 
-1. You should then see that your local and remote (origin) repos are synchronized.
+3. You should then see that your local and remote (origin) repos are synchronized.
 
   ![Local and origin branches synchronized on the same commit](img/workflow8.png)
 
