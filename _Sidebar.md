@@ -7,7 +7,7 @@
 
 
 **Contributing**
-* [[How to Submit a Contribution]]
+* [[Contribution Workflow]]
   * [[Contribution Diagram]]
 
 **Advanced Techniques**
