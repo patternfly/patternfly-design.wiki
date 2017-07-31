@@ -23,6 +23,9 @@ We recommend using Atom to edit .md files. You can reference the GitHub Markdown
 3. Add and edit the relevant files and images. Feel free to discard example and placeholder content from the pattern-template folder.
 
 ### Commit (save) your changes
+
+When you add a new file to your repository or make a change, you need to stage, commit, and push that change to your remote repository.
+
 1. Click on the `Commit` button in the toolbar. Commit is like saving a version of one or more files.
 2. The number next to the "file status", indicates the number of changes.
 
