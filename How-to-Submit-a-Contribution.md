@@ -55,7 +55,7 @@ This send your committed changes to the remote PatternFly-Design repo, so that o
   ![Local and origin branches synchronized on the same commit](img/workflow8.png)
 
 ### Create a Pull Request (submit your changes to Patternfly)
-1. Go to `Repository > Create Pull Request`
+1. In the SourceTree menu bar, Go to `Repository > Create Pull Request`
 
   ![Creating a new pull request](img/workflow9.png)
 
