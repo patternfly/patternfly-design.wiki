@@ -28,7 +28,7 @@ We recommend using Atom to edit .md files. You can reference the GitHub Markdown
 
   ![Committing changes](img/workflow3.png)
 
-1. Check the boxes next to any files that you wish to include (checking `Unstaged files` will automatically move them all over) They will move from `Unstaged files` into `Staged files`
+1. In the bottom pane of the screen, check the boxes next to any files that you would like to include, when you commit your files. (checking `Unstaged files` will automatically move them all over) They will move from `Unstaged files` into `Staged files`
 
   ![Staging files](img/workflow5.png)
 
