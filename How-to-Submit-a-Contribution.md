@@ -33,8 +33,8 @@ We recommend using Atom to edit .md files. You can reference the GitHub Markdown
   ![Staging files](img/workflow5.png)
 
 1. Add a description (usually 55 characters or fewer) of your edits.
-1. Click `Commit`
-1. Click `Push`
+1. Click the `Commit`
+1. Click the `Push` button to push your committed changes.
 
   ![Pushing changes](img/workflow6.png)
 
