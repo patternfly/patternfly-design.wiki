@@ -8,7 +8,9 @@ The first thing you should always do, when contributing a new pattern, or making
 
   ![Pulling in SourceTree](img/workflow1.png)
 
-1. A modal will pop up. Where it says, `Pull from repository`, select `upstream` from the drop down menu. Where it says `Remote branch to pull:` select `master` from the drop down menu. Check the box that says `Rebase instead of merge`
+1. A modal will pop up. Where it says, `Pull from repository`, select `upstream` from the drop down menu. 
+2. Where it says `Remote branch to pull:` select `master` from the drop down menu. 
+3. Check the box that says `Rebase instead of merge`
 
   ![Pulling in SourceTree](img/workflow2.png)
 
