@@ -2,7 +2,7 @@
 * [[Terminology]]
 
 **First Time Setup for Contributions**
-* [[Setup your Environment]]
+* [[How to Setup your Contribution Environment]]
   * [[Setup Diagram]]
 
 
