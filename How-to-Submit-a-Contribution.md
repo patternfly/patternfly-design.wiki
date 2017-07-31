@@ -24,11 +24,11 @@ We recommend using Atom to edit .md files. You can reference the GitHub Markdown
 
 ### Commit (save) your changes
 1. Click on the `Commit` button in the toolbar. Commit is like saving a version of one or more files.
-2. The number next to the "file status", indicates the number of changes made and ready to commit.
+2. The number next to the "file status", indicates the number of changes.
 
   ![Committing changes](img/workflow3.png)
 
-1. In the bottom pane of the screen, check the boxes next to any files that you would like to include, when you commit your files. (checking `Unstaged files` will automatically move them all over) They will move from `Unstaged files` into `Staged files`
+1. In the bottom pane of the screen, check the boxes next to any changed files that you would like to include, when you commit your files. (selecting the `Unstaged files` checkbox, will automatically select all files.) Selected files will move from `Unstaged files` into `Staged files`
 
   ![Staging files](img/workflow5.png)
 
