@@ -23,7 +23,8 @@ We recommend using Atom to edit .md files. You can reference the GitHub Markdown
 3. Add and edit the relevant files and images. Feel free to discard example and placeholder content from the pattern-template folder.
 
 ### Commit (save) your changes
-1. Click on the `Commit` button in the toolbar
+1. Click on the `Commit` button in the toolbar.
+2. The number next to the ??, indicates the number of changes made and ready to commit.
 
   ![Committing changes](img/workflow3.png)
 
