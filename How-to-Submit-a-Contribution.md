@@ -17,9 +17,12 @@ The first thing you should always do, when contributing a new pattern, or making
 ### Create or update the pattern
 We recommend using Atom to edit .md files. You can reference the GitHub Markdown files for help formatting.
 
-1. Use Finder to open up your "patternfly-design" folder
-1. Locate the folder for the pattern you hope to edit under pattern-library
-  - If the folder does not exist, copy the pattern-template folder, paste it in the relevant location, and rename it
+1. On your desktop, use Finder to open up your "patternfly-design" folder.
+1. Locate the folder for the pattern you hope to edit, in the "pattern-library" folder.
+  - If this folder does not exist;
+    a. Copy the "pattern-template" folder
+    b. Paste it in a location, within the "pattern-library" folder, that makes the most sense for the pattern content
+    c. Rename the folder, to reflect the content of the pattern
 3. Add and edit the relevant files and images. Feel free to discard example and placeholder content from the pattern-template folder.
 
 ### Commit (save) your changes
