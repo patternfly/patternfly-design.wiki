@@ -26,7 +26,7 @@ We recommend using Atom to edit .md files. You can reference the GitHub Markdown
 
 When you add a new file to your repository or make a change, you need to stage, commit, and push that change to your remote repository.
 
-1. Click on the `Commit` button in the toolbar. Commit is like saving a version of one or more files.
+1. Click on the `Commit`icon, in the toolbar. Commit is like saving a version of one or more files.
 2. The number next to the "file status", indicates the number of changes.
 
   ![Committing changes](img/workflow3.png)
