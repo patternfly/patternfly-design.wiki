@@ -36,7 +36,7 @@ When you add a new file to your repository or make a change, you need to stage, 
   ![Staging files](img/workflow5.png)
 
 4. Add a description (usually 55 characters or fewer) of your edits.
-5. Click the `Commit`
+5. Click the `Commit` button.
 
 ### Push your changes
 
