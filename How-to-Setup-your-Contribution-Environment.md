@@ -1,4 +1,4 @@
-## Get the tools and file you need to get started!
+## Get the tools and files you need to get started!
 
 To contribute to PatternFly you will need the following:
 * A GitHub account
