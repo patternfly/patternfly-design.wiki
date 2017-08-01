@@ -31,7 +31,7 @@ When you add a new file to your repository or make a change, you need to stage, 
 
   ![Committing changes](img/workflow3.png)
 
-3. In the bottom pane of the screen, check the boxes next to any changed files that you would like to include, when you commit your files. (selecting the `Unstaged files` checkbox, will automatically select all files.) Selected files will move from `Unstaged files` into `Staged files`
+3. In the bottom pane of the screen, check the boxes next to any changed files that you would like to include, when you commit your files. (selecting the `Unstaged files` checkbox, will automatically select all files.) Selected files will move from `Unstaged files` into `Staged files`.
 
   ![Staging files](img/workflow5.png)
 
