@@ -76,4 +76,4 @@ This sends your committed changes to the remote PatternFly-Design repo, so that 
 
 ### Working on more than one PatternFly contribution, at a time?
 
-#### If you are comfortable with this process and want to work on multiple features simultaneously, [Read the multiple branches guide here](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches).
+#### If you are comfortable with this process and want to work on multiple features simultaneously, [Learn about Multiple Branches here](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches).
