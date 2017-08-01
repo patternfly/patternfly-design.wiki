@@ -46,7 +46,7 @@ This sends your committed changes to the remote PatternFly-Design repo, so that 
 
   ![Pushing changes](img/workflow6.png)
 
-2. A modal will pop up, make sure `origin` is selected where it says `Push to repository` and select the branch you wish to push then click `OK`
+2. A modal will pop up, make sure `origin` is selected where it says `Push to repository` and select the branch you wish to push then click the `OK` button.
 
   ![Selecting a branch to push to](img/workflow7.png)
 
