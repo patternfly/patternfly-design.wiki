@@ -42,7 +42,7 @@ When you add a new file to your repository or make a change, you need to stage, 
 
 1. Click the `Push` button to push your committed changes.
 
-This send your committed changes to the remote PatternFly-Design repo, so that others may access them.
+This sends your committed changes to the remote PatternFly-Design repo, so that others may access them.
 
   ![Pushing changes](img/workflow6.png)
 
