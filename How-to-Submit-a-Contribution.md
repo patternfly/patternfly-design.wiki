@@ -51,7 +51,7 @@ This sends your committed changes to the remote PatternFly-Design repo, so that 
 
   ![Selecting a branch to push to](img/workflow7.png)
 
-4. You should then see that your local and remote (origin) repos are synchronized.
+4. You should then see that your local and remote (origin) repos are synchronized. The branch you are pushing from and your github github repository (origin/"branch") should be on the same line together, indicating they are in sync.
 
   ![Local and origin branches synchronized on the same commit](img/workflow8.png)
 
