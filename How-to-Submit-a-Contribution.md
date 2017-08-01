@@ -4,7 +4,7 @@
 
 The first thing you should always do, when contributing a new pattern, or making changes to an existing pattern, is to make sure all of the files you are working with are up to date.
 
-1. Make sure that your local repository is selected, and click `Pull`
+1. Make sure that your local repository is selected, and click the `Pull` icon, in the toolbar.
 
   ![Pulling in SourceTree](img/workflow1.png)
 
