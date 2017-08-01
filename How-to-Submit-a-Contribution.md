@@ -25,6 +25,8 @@ We recommend using Atom to edit .md files. You can reference the GitHub Markdown
     c. Rename the folder, to reflect the content of the pattern<br>
 3. Add and edit the relevant files and images. Feel free to discard example and placeholder content, in these template files.
 
+Hint: When using the Atom editor, you can view your markdown changes, by navigating the main menu: Packages > Markdown Preview > Toggle Preview.
+
 ### Commit (save) your changes
 
 When you add a new file to your repository or make a change, you need to stage, commit, and push that change to your remote repository.
