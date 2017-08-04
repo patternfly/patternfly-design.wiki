@@ -18,12 +18,12 @@ The first thing you should always do, when contributing a new pattern, or making
 We recommend using Atom to edit .md files. You can reference the GitHub Markdown files for help formatting.
 
 1. On your desktop, use Finder to open up your "patternfly-design" folder.
-1. Locate the folder for the pattern you hope to edit, in the "pattern-library" folder.<br>
+1. Locate the folder, for the pattern you hope to edit, in the "pattern-design" folder.<br>
   - If this folder does not exist;<br>
-    a. Copy the "pattern-template" folder<br>
-    b. Paste it in a location, within the "pattern-library" folder, that makes the most sense for the pattern content<br>
-    c. Rename the folder, to reflect the content of the pattern<br>
-3. Add and edit the relevant files and images. Feel free to discard example and placeholder content, in these template files.
+    a. Copy the "pattern-template" folder, located in the "pattern-design" folder<br>
+    b. Paste it in a location, within the "pattern-design" folder, that was specified on the GitHub issue, for this pattern.<br>
+    c. Rename the folder, to as was specified on the GitHub issue, for this pattern.<br>
+3. Add and edit the relevant files and images, in this folder. Feel free to discard example and placeholder content, in these template files.
 
 Hint: When using the Atom editor, you can view your markdown changes, by navigating the main menu: Packages > Markdown Preview > Toggle Preview.
 
