@@ -2,12 +2,12 @@ Hello, we are glad you’re here! We need contributors to help PatternFly improv
 
 This page explains:
 
-* What is a PatternFly contribution
+* What is a PatternFly contribution?
 * How to make a contribution
 
 PatternFly adheres to the [Contributor Covenant Code of Conduct](http://contributor-covenant.org). As a PatternFly community member, you are expected to uphold this code of conduct, whether that be attending a community meeting, replying to the mailing list or contributing.
 
-What is a PatternFly Contribution?
+## What is a PatternFly Contribution?
 ---
 There are many ways you can contribute to PatternFly design. You don't need to have years of expertise to make a contribution, just a desire to learn about design and become part of a community of designers and developers working top create a better experience for enterprise users.
 
@@ -39,7 +39,7 @@ You can browse [Open Issues](https://github.com/patternfly/patternfly-design/iss
 Usability testing is essential to the practice of user experience design. Within the PatternFly project, our goal is to base design recommendations on empirical data. A good way to get started as a design contributor for PatternFly is to offer to conduct a usability test of existing content. If you are interested in performing usability testing, please contact us on the mailing list (patternfly@redhat.com) and we will make some suggestions on where to start.
 
 
-How to Contribute
+## How to Make a Contribution
 ---
 If you don’t know how to contribute, using GitHub, don’t worry! We are aware that GitHub was created by and for developers. That’s why we’ve created guides to get you up and running. If you need additional help, [contact us](https://www.patternfly.org/get-started/contribute/#contact-us).
 
