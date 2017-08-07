@@ -2,8 +2,8 @@ Hello, we are glad you’re here! We need contributors to help PatternFly improv
 
 This page explains:
 
-_* What is a PatternFly contribution?_
-_* How to make a contribution_
+** * What is a PatternFly contribution?**
+** * How to make a contribution**
 
 PatternFly adheres to the [Contributor Covenant Code of Conduct](http://contributor-covenant.org). As a PatternFly community member, you are expected to uphold this code of conduct, whether that be attending a community meeting, replying to the mailing list or contributing.
 
@@ -11,11 +11,11 @@ PatternFly adheres to the [Contributor Covenant Code of Conduct](http://contribu
 
 There are many ways you can contribute to PatternFly design. You don't need to have years of expertise to make a contribution, just a desire to learn about design and become part of a community of designers and developers working top create a better experience for enterprise users.
 
-### Learn the Terms
+**Learn the Terms**
 If you are new to GitHub and the contribution process, we've provided an overview, of some of the base GitHub lingo, to help you get started,
 [Terminology](https://github.com/patternfly/patternfly-design/wiki/Terminology)
 
-_Propose a new pattern or an enhancement to an existing pattern_
+**Propose a new pattern or an enhancement to an existing pattern**
 
 Start by opening a new GitHub Issue and labeling it as “Change Request” to modify an existing component or as “New Pattern” to propose something new. A design proposal may have many forms, but it should answer these questions:
 
@@ -26,7 +26,7 @@ Start by opening a new GitHub Issue and labeling it as “Change Request” to m
 
 All proposals will be reviewed, and if accepted, assigned for follow-up work. If you are available to perform this work, please feel free to assign yourself. Otherwise, accepted requests will be placed in a queue waiting for available resources.
 
-_Report Bugs_
+**Report Bugs**
 
 Before creating a bug report, check the list of known bugs and open issues. Bugs are tracked as GitHub issues. When you create a bug report, include as many details as possible, use a clear and descriptive title, and remember that an image is worth a thousand words, so try to add images and links to rawgit when possible.
 
@@ -34,7 +34,7 @@ _Fix Bugs_
 
 You can browse [Open Issues](https://github.com/patternfly/patternfly-design/issues) and assign one to yourself. You can make updates and send a pull request (PR) when done to submit your changes for review. See the [GitHub Contribution Guide](@GitHub Contribution Guide) for instructions on how to do this.
 
-_Perform a Usability Test_
+**Perform a Usability Test**
 
 Usability testing is essential to the practice of user experience design. Within the PatternFly project, our goal is to base design recommendations on empirical data. A good way to get started as a design contributor for PatternFly is to offer to conduct a usability test of existing content. If you are interested in performing usability testing, please contact us on the mailing list (patternfly@redhat.com) and we will make some suggestions on where to start.
 
