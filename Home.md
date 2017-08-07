@@ -2,8 +2,8 @@ Hello, we are glad you’re here! We need contributors to help PatternFly improv
 
 This page explains:
 
-*What is a PatternFly contribution? 
-*How to make a contribution
+* What is a PatternFly contribution?  
+* How to make a contribution
 
 PatternFly adheres to the [Contributor Covenant Code of Conduct](http://contributor-covenant.org). As a PatternFly community member, you are expected to uphold this code of conduct, whether that be attending a community meeting, replying to the mailing list or contributing.
 
