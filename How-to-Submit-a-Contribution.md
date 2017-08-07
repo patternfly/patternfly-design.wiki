@@ -1,6 +1,7 @@
 Let's get started!
 
-## Basic steps:
+## Basic steps:  
+There are 5, basic, ordered steps to remember when making a contribution.
 
 1. Pull
 2. Commit
@@ -9,6 +10,7 @@ Let's get started!
 5. Create Pull Request
 
 ## Detailed steps:
+Follow these detailed guidelines, of the 5 basic steps, to learn how to submit a contribution.
 
 ### Always start by making sure the you have the latest files to work with.
 
