@@ -12,7 +12,7 @@ There are 5, basic, ordered steps to remember when making a contribution.
 ## Detailed steps:
 Follow these detailed guidelines, of the 5 basic steps, to learn how to submit a contribution.
 
-### Always start by making sure the you have the latest files to work with.
+### 1. Always start by making sure the you have the latest files to work with.
 
 The first thing you should always do, when contributing a new pattern, or making changes to an existing pattern, is to make sure all of the files you are working with are up to date.
 
@@ -26,7 +26,7 @@ The first thing you should always do, when contributing a new pattern, or making
 
   ![Pulling in SourceTree](img/workflow2.png)
 
-### Create or update the pattern
+### 2. Create or update the pattern
 We recommend using Atom to edit .md files. You can reference the GitHub Markdown files for help formatting.
 
 1. On your desktop, use Finder to open up your "patternfly-design" folder.
@@ -79,7 +79,7 @@ All folder and markdown file names should be in lower case with dashes in place 
 Image file names should include the name of the pattern and, if possible, the defining feature of the image. Most importantly, however is that the name is descriptive and not something like "image13copy.png" Source files for all images used in the pattern library should be stored in the "design/documents" folder for the pattern in question.  This will allow image files to be updated in the future, if needed.
 
 
-### Commit (save) your changes
+### 3. Commit (save) your changes
 
 When you add a new file to your repository or make a change, you need to stage, commit, and push that change to your remote repository.
 
@@ -95,7 +95,7 @@ When you add a new file to your repository or make a change, you need to stage, 
 4. Add a description (usually 55 characters or fewer) of your edits, for the Commit.
 5. Click the `Commit` button, to commit all stages changes.
 
-### Push your changes
+### 4. Push your changes
 
 1. Click the `Push` icon, in the toolbar, to push your committed changes.
 
@@ -112,7 +112,7 @@ This sends your committed changes from your local repo, to the remote PatternFly
 
   ![Local and origin branches synchronized on the same commit](img/workflow8.png)
 
-### Create a Pull Request (submit your changes to Patternfly)
+### 5. Create a Pull Request (submit your changes to Patternfly)
 
 Whether you are making a change to an existing pattern or adding a new one, you will need to send a [pull request (PR)](https://help.github.com/articles/about-pull-requests/) written in [markdown](https://guides.github.com/features/mastering-markdown/) to the patternfly-design repo (If you can read this, you're already in the patternfly-design repo!). The PR will be a way for stakeholders to review, discuss, and refine the design with the goal of merging it as PatternFly documentation and making it viewable on patternfly.org. Design documents are living documents, therefore new PRs may be opened to add to or modify the documentation as necessary. 
 
