@@ -44,9 +44,9 @@ Usability testing is essential to the practice of user experience design. Within
 We use GitHub to manage contributions to PatternFly.  
 If you don’t know how to contribute, using GitHub, don’t worry! We are aware that GitHub was created by and for developers. That’s why we’ve created guides, to get you up and running. If you need additional help, [contact us](https://www.patternfly.org/get-started/contribute/#contact-us).
 
-- [How to Setup your Contribution Environment](https://github.com/patternfly/patternfly-design/wiki/Git-Setup)
+- [How to Setup your Contribution Environment](https://github.com/patternfly/patternfly-design/wiki/How-to-Setup-your-Contribution-Environment)
   - [Setup diagram](https://github.com/patternfly/patternfly-design/wiki/Setup-Diagram)
-- [How to Submit a Contribution](https://github.com/patternfly/patternfly-design/wiki/Contribution-Workflow)
+- [How to Submit a Contribution](https://github.com/patternfly/patternfly-design/wiki/How-to-Submit-a-Contribution)
   - [Contribution diagram](https://github.com/patternfly/patternfly-design/wiki/Contribution-Diagram)
 - [Working with multiple branches](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches)
   - [Branching diagram](https://github.com/patternfly/patternfly-design/wiki/Branching-Diagram)
