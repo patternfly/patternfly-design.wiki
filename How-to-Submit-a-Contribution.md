@@ -26,7 +26,7 @@ The first thing you should always do, when contributing a new pattern, or making
 
   ![Pulling in SourceTree](img/workflow2.png)
 
-### 2. Create or update the pattern
+### Create or update the pattern
 We recommend using Atom to edit .md files. You can reference the GitHub Markdown files for help formatting.
 
 1. On your desktop, use Finder to open up your "patternfly-design" folder.
@@ -79,7 +79,7 @@ All folder and markdown file names should be in lower case with dashes in place 
 Image file names should include the name of the pattern and, if possible, the defining feature of the image. Most importantly, however is that the name is descriptive and not something like "image13copy.png" Source files for all images used in the pattern library should be stored in the "design/documents" folder for the pattern in question.  This will allow image files to be updated in the future, if needed.
 
 
-### 3. Commit (save) your changes
+### 2. Commit (save) your changes
 
 When you add a new file to your repository or make a change, you need to stage, commit, and push that change to your remote repository.
 
@@ -88,12 +88,13 @@ When you add a new file to your repository or make a change, you need to stage, 
 
   ![Committing changes](img/workflow3.png)
 
-3. In the bottom pane of the screen, under "Unstaged", check the boxes next to any changed files that you would like to include, when you commit your files. (selecting the `Unstaged files` checkbox, will automatically select all files.) Selected files will move from `Unstaged files` into `Staged files`.
+### 3. Select the changes
+1. In the bottom pane of the screen, under "Unstaged", check the boxes next to any changed files that you would like to include, when you commit your files. (selecting the `Unstaged files` checkbox, will automatically select all files.) Selected files will move from `Unstaged files` into `Staged files`.
 
   ![Staging files](img/workflow5.png)
 
-4. Add a description (usually 55 characters or fewer) of your edits, for the Commit.
-5. Click the `Commit` button, to commit all stages changes.
+2. Add a description (usually 55 characters or fewer) of your edits, for the Commit.
+3. Click the `Commit` button, to commit all stages changes.
 
 ### 4. Push your changes
 
