@@ -29,9 +29,6 @@ Hint: When using the Atom editor, you can view your markdown changes, by navigat
 
 ## Folder + File Structure
 
-
-File Structure
----
 Files in this repository adhere to the following file structure
 
 ```
