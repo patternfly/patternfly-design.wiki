@@ -12,7 +12,7 @@ There are 5, basic, ordered steps to remember when making a contribution.
 ## Detailed steps:
 Follow these detailed guidelines, of the 5 basic steps, to learn how to submit a contribution.
 
-### 1. Always start by making sure the you have the latest files to work with.
+### 1. Pull: always start by making sure the you have the latest files to work with.
 
 The first thing you should always do, when contributing a new pattern, or making changes to an existing pattern, is to make sure all of the files you are working with are up to date.
 
