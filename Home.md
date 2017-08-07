@@ -15,7 +15,7 @@ There are many ways you can contribute to PatternFly design. You don't need to h
 If you are new to GitHub and the contribution process, we've provided an overview, of some of the base GitHub lingo, to help you get started,
 [Terminology](https://github.com/patternfly/patternfly-design/wiki/Terminology)
 
-**Propose a new pattern or an enhancement to an existing pattern**
+**1. A proposal for a new pattern or an enhancement, to an existing pattern**
 
 Start by opening a new GitHub issue, [here](https://github.com/patternfly/patternfly-design/issues), and labeling it as “Change Request” to modify an existing component or as “New Pattern” to propose something new. A design proposal may have many forms, but it should answer these questions:
 
@@ -26,13 +26,13 @@ Start by opening a new GitHub issue, [here](https://github.com/patternfly/patter
 
 All proposals will be reviewed, and if accepted, assigned for follow-up work. If you are available to perform this work, please feel free to assign yourself. Otherwise, accepted requests will be placed in a queue waiting for available resources.
 
-**Report Bugs**
+**2. Reporting of a Bug**  
 
 Before creating a bug report, check the list of known bugs and open issues, on the ["patternfly-design"](https://github.com/patternfly/patternfly-design/issues) list of issues, in GitHub. Bugs are tracked as GitHub issues. When you create a bug report, include as many details as possible, use a clear and descriptive title, and remember that an image is worth a thousand words, so try to add images and links to rawgit when possible.
 
-**Fix Bugs**
+**3. Fixing a Bug**  
 
-You can browse [Open Issues](https://github.com/patternfly/patternfly-design/issues) and assign one to yourself. You can make updates and send a pull request (PR) when done to submit your changes for review. See the [GitHub Contribution Guide](@GitHub Contribution Guide) for instructions on how to do this.
+You can browse [Open Issues](https://github.com/patternfly/patternfly-design/issues) and assign one to yourself. You can make updates and send a pull request (PR) when done, to submit your changes for review. See the [GitHub Contribution Guide](@GitHub Contribution Guide) for instructions on how to do this.
 
 **Perform a Usability Test**
 
