@@ -1,5 +1,15 @@
 ### Let's get started!
 
+# Basic steps to submitting a contribution:
+
+1. Pull
+2. Commit
+3. Select
+4. Push
+5. Create Pull Request
+
+## Detailed steps on "How to" submit a contribution:
+
 ### Always start by making sure the you have the latest files to work with.
 
 The first thing you should always do, when contributing a new pattern, or making changes to an existing pattern, is to make sure all of the files you are working with are up to date.
@@ -80,14 +90,14 @@ When you add a new file to your repository or make a change, you need to stage, 
 
   ![Staging files](img/workflow5.png)
 
-4. Add a description (usually 55 characters or fewer) of your edits.
-5. Click the `Commit` button.
+4. Add a description (usually 55 characters or fewer) of your edits, for the Commit.
+5. Click the `Commit` button, to commit all stages changes.
 
 ### Push your changes
 
 1. Click the `Push` icon, in the toolbar, to push your committed changes.
 
-This sends your committed changes to the remote PatternFly-Design repo, so that others may access them.
+This sends your committed changes from your local repo, to the remote PatternFly-Design repo, so that others may access them.
 
   ![Pushing changes](img/workflow6.png)
 
