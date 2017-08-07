@@ -61,6 +61,9 @@ This sends your committed changes to the remote PatternFly-Design repo, so that 
   ![Local and origin branches synchronized on the same commit](img/workflow8.png)
 
 ### Create a Pull Request (submit your changes to Patternfly)
+
+Whether you are making a change to an existing pattern or adding a new one, you will need to send a [pull request (PR)](https://help.github.com/articles/about-pull-requests/) written in [markdown](https://guides.github.com/features/mastering-markdown/) to the patternfly-design repo (If you can read this, you're already in the patternfly-design repo!). The PR will be a way for stakeholders to review, discuss, and refine the design with the goal of merging it as PatternFly documentation and making it viewable on patternfly.org. Design documents are living documents, therefore new PRs may be opened to add to or modify the documentation as necessary. 
+
 1. In the SourceTree menu bar, Go to `Repository > Create Pull Request`
 
   ![Creating a new pull request](img/workflow9.png)
