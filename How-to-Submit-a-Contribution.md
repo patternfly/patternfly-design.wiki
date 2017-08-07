@@ -27,8 +27,7 @@ We recommend using Atom to edit .md files. You can reference the GitHub Markdown
 
 Hint: When using the Atom editor, you can view your markdown changes, by navigating the main menu: Packages > Markdown Preview > Toggle Preview.
 
-## Folder + File Structure
-
+## Folder + File Structure  
 Files in this repository adhere to the following file structure
 
 ```
