@@ -2,8 +2,8 @@ Hello, we are glad you’re here! We need contributors to help PatternFly improv
 
 This page explains:
 
-** * What is a PatternFly contribution?**
-** * How to make a contribution**
+**What is a PatternFly contribution?**  
+**How to make a contribution**
 
 PatternFly adheres to the [Contributor Covenant Code of Conduct](http://contributor-covenant.org). As a PatternFly community member, you are expected to uphold this code of conduct, whether that be attending a community meeting, replying to the mailing list or contributing.
 
@@ -11,7 +11,7 @@ PatternFly adheres to the [Contributor Covenant Code of Conduct](http://contribu
 
 There are many ways you can contribute to PatternFly design. You don't need to have years of expertise to make a contribution, just a desire to learn about design and become part of a community of designers and developers working top create a better experience for enterprise users.
 
-**Learn the Terms**
+**Learn the Terms**  
 If you are new to GitHub and the contribution process, we've provided an overview, of some of the base GitHub lingo, to help you get started,
 [Terminology](https://github.com/patternfly/patternfly-design/wiki/Terminology)
 
