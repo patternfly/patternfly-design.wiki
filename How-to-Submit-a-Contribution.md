@@ -1,6 +1,6 @@
 ### Let's get started!
 
-# Basic steps to submitting a contribution:
+## Basic steps to submitting a contribution:
 
 1. Pull
 2. Commit
