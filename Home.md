@@ -1,6 +1,9 @@
 Hello, we are glad you’re here! We need contributors to help PatternFly improve and grow. There are many ways to participate in the PatternFly community, from design concepts and ideas to code and research!
 
-This page contains some tips and guidelines for contributing to PatternFly. These are just guidelines, not rules; use your best judgment and take a minute to review our Code of Conduct:
+This page explains:
+
+* What is a PatternFly contribution
+* How to make a contribution
 
 PatternFly adheres to the [Contributor Covenant Code of Conduct](http://contributor-covenant.org). As a PatternFly community member, you are expected to uphold this code of conduct, whether that be attending a community meeting, replying to the mailing list or contributing.
 
@@ -47,9 +50,6 @@ If you don’t know how to contribute, using GitHub, don’t worry! We are aware
 - [Working with multiple branches](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches)
   - [Branching diagram](https://github.com/patternfly/patternfly-design/wiki/Branching-Diagram)
 
-### Making Changes to the Design Repo
-
-Whether you are making a change to an existing pattern or adding a new one, you will need to send a [pull request (PR)](https://help.github.com/articles/about-pull-requests/) written in [markdown](https://guides.github.com/features/mastering-markdown/) to the patternfly-design repo (If you can read this, you're already in the patternfly-design repo!). The PR will be a way for stakeholders to review, discuss, and refine the design with the goal of merging it as PatternFly documentation and making it viewable on patternfly.org. Design documents are living documents, therefore new PRs may be opened to add to or modify the documentation as necessary.
 
 File Structure
 ---
