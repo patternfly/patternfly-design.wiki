@@ -26,15 +26,15 @@ Start by opening a new GitHub issue, [here](https://github.com/patternfly/patter
 
 All proposals will be reviewed, and if accepted, assigned for follow-up work. If you are available to perform this work, please feel free to assign yourself. Otherwise, accepted requests will be placed in a queue waiting for available resources.
 
-**2. Reporting of a Bug**  
+**2. Report a Bug**  
 
 Before creating a bug report, check the list of known bugs and open issues, on the ["patternfly-design"](https://github.com/patternfly/patternfly-design/issues) list of issues, in GitHub. Bugs are tracked as GitHub issues. When you create a bug report, include as many details as possible, use a clear and descriptive title, and remember that an image is worth a thousand words, so try to add images and links to rawgit when possible.
 
-**3. Fixing a Bug**  
+**3. Fix a Bug**  
 
 You can browse [Open Issues](https://github.com/patternfly/patternfly-design/issues) and assign one to yourself. You can make updates and send a pull request (PR) when done, to submit your changes for review. See the [GitHub Contribution Guide](@GitHub Contribution Guide) for instructions on how to do this.
 
-**4. Perform a Usability Test**
+**4. Conduct a Usability Test**
 
 Usability testing is essential to the practice of user experience design. Within the PatternFly project, our goal is to base design recommendations on empirical data. A good way to get started as a design contributor for PatternFly is to offer to conduct a usability test of existing content. If you are interested in performing usability testing, please contact us on the mailing list (patternfly@redhat.com) and we will make some suggestions on where to start.
 
