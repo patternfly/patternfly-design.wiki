@@ -27,6 +27,50 @@ We recommend using Atom to edit .md files. You can reference the GitHub Markdown
 
 Hint: When using the Atom editor, you can view your markdown changes, by navigating the main menu: Packages > Markdown Preview > Toggle Preview.
 
+## Folder + File Structure
+
+
+File Structure
+---
+Files in this repository adhere to the following file structure
+
+```
+├── pattern-library
+│   └── {category-name}
+│       └── {pattern-name}
+│           ├── discovery
+│           │   ├── documents
+│           │   │   ├── ...
+│           │   │   └── ...
+│           │   ├── img
+│           │   │   ├── {pattern-name}-{variation-name}.png
+│           │   │   ├── {pattern-name}-{variation-name}-callout.png
+│           │   │   └── ...
+│           │   └── discovery.md
+│           ├── design
+│           │   ├── documents
+│           │   │   ├── ...
+│           │   │   └── ...
+│           │   ├── img
+│           │   │   ├── {pattern-name}-{variation-name}.png
+│           │   │   ├── {pattern-name}-{variation-name}-callout.png
+│           │   │   └── ...
+│           │   ├── design.md
+│           │   └── overview.md
+│           ├── usability-testing
+│           │   ├── documents
+│           │   │   ├── ...
+│           │   │   └── ...
+│           │   └── usability-testing.md
+│           └── site.md
+
+...
+```
+
+All folder and markdown file names should be in lower case with dashes in place of spaces.
+Image file names should include the name of the pattern and, if possible, the defining feature of the image. Most importantly, however is that the name is descriptive and not something like "image13copy.png" Source files for all images used in the pattern library should be stored in the "design/documents" folder for the pattern in question.  This will allow image files to be updated in the future, if needed.
+
+
 ### Commit (save) your changes
 
 When you add a new file to your repository or make a change, you need to stage, commit, and push that change to your remote repository.
