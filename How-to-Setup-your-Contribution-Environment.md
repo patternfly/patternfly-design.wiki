@@ -1,7 +1,7 @@
 ## Get the tools and files you need to get started!
 
 To contribute to PatternFly you will need the following:
-* A **GitHub** account
+* A **GitHub** account  
   First, you can register for a GitHub account on [GitHub](https://www.github.com)
 * **SourceTree** This app is free and can be [downloaded here](https://www.sourcetreeapp.com)
   This will be used for moving your working files from your desktop, to the PatternFly-Design repository, in GitHub.
