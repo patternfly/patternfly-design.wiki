@@ -31,18 +31,18 @@ Setting up the SourceTree environment, for use with the PatternFly-Design file r
 
 ### Connect an Account:
 1. [Download SourceTree](https://www.sourcetreeapp.com)
-1. Open the SourceTree App (create an account if necessary, or sign in with, a SourceTree or Google account. Your JIRA account will not work.)
-1. On the Connect an account page, select the account that you will use to connect to the PatternFly-Design repo, by choosing GitHub and sign in with your GitHub credentials, then click the `Continue` button.
+2. Open the SourceTree App (create an account if necessary, or sign in with, a SourceTree or Google account. Your JIRA account will not work.)
+3. On the Connect an account page, select the account that you will use to connect to the PatternFly-Design repo, by choosing GitHub and sign in with your GitHub credentials, then click the `Continue` button.
 
   ![Signing into Github from SourceTree](img/setup2.png)
 
 ### Create a copy of the PatternFly-Design repo to your desktop
 1. On the Clone a repository page, scroll until you see the line named `<yourgithubusername>/patternfly-design` and select it.
-1. In the Destination field, type or browse for the desktop folder, in which you would like to store your local copy of patternfly-design. (This will create a local copy of the patternfly-design assets, on your desktop.) Now, click the `Clone` button.
+2. In the Destination field, type or browse for the desktop folder, in which you would like to store your local copy of patternfly-design. (This will create a local copy of the patternfly-design assets, on your desktop.) Now, click the `Clone` button.
 
   ![Cloning a repository in SourceTree](img/setup5.png)
 
-1. SourceTree will present you with a list of your repositories. Make sure you are on the `Local` tab, in the upper left corner, and double click on your patternfly-design repository, located in the list.
+3. SourceTree will present you with a list of your repositories. Make sure you are on the `Local` tab, in the upper left corner, and double click on your patternfly-design repository, located in the list.
 
   ![Viewing a local repository](img/setup6.png)
 
