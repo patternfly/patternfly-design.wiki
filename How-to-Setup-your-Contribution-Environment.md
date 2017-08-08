@@ -54,7 +54,7 @@ Setting up the SourceTree environment, for use with the PatternFly-Design file r
 
   ![Adding a remote repository](img/setup8.png)
 
-1. Click on the `Fetch` button, then click `OK`. Fetch will import any changes, that have been committed to the remote repository, into your local repo.
+1. In the toolbar, click on the `Fetch` icon, then click the `OK` button. Fetch will import any changes, that have been committed to the remote repository, into your local repo.
 
   ![Fetching in SourceTree](img/setup9.png)
 
