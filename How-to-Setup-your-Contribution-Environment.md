@@ -46,7 +46,7 @@ Setting up the SourceTree environment, for use with the PatternFly-Design file r
 
   ![Viewing a local repository](img/setup6.png)
 
-1. Go to `Repository > Add Remote`
+4. In the SourceTree application menu, go to `Repository > Add Remote`
 
   ![Adding a remote repository](img/setup7.png)
   - Name it `upstream` (make sure to use lowercase) and paste in the URL `https://github.com/patternfly/patternfly-design.git`
