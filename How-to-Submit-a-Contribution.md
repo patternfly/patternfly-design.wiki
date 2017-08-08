@@ -1,10 +1,22 @@
-### Let's get started!
+Let's get started!
 
-### Always start by making sure the you have the latest files to work with.
+## Basic steps:  
+There are 5, basic, ordered steps to remember when making a contribution.
+
+1. Pull
+2. Commit
+3. Select
+4. Push
+5. Create Pull Request
+
+## Detailed steps:
+Follow these detailed guidelines, of the 5 basic steps, to learn how to submit a contribution.
+
+### 1. Pull: always start by making sure the you have the latest files to work with.
 
 The first thing you should always do, when contributing a new pattern, or making changes to an existing pattern, is to make sure all of the files you are working with are up to date.
 
-1. Make sure that your local repository is selected, and click `Pull`
+1. Make sure that your local repository is selected, and click the `Pull` icon, in the toolbar.
 
   ![Pulling in SourceTree](img/workflow1.png)
 
@@ -17,44 +29,94 @@ The first thing you should always do, when contributing a new pattern, or making
 ### Create or update the pattern
 We recommend using Atom to edit .md files. You can reference the GitHub Markdown files for help formatting.
 
-1. Use Finder to open up your patternfly-design folder
-1. Locate the folder for the pattern you hope to edit under pattern-library
-  - If the folder does not exist, copy the pattern-template folder, paste it in the relevant location, and rename it
-3. Add and edit the relevant files and images. Feel free to discard example and placeholder content from the pattern-template folder.
+1. On your desktop, use Finder to open up your "patternfly-design" folder.
+1. Locate the folder, for the pattern you would like to edit, from the "pattern-design" folder.<br>
+  - If this folder does not exist;<br>
+    a. Copy the "pattern-template" folder, located in the "pattern-design" folder<br>
+    b. Paste it in a location, within the "pattern-design" folder, that was specified on the GitHub issue, for this pattern.<br>
+    c. Rename the folder, as was specified on the GitHub issue, for this pattern.<br>
+3. Add and edit the relevant files and images, in this folder. Feel free to discard example and placeholder content, in these template files.
 
-### Commit (save) your changes
+Hint: When using the Atom editor, you can view your markdown changes, by navigating the main menu: Packages > Markdown Preview > Toggle Preview.
+
+### Folder + File Structure  
+Files in this repository adhere to the following file structure
+
+```
+├── pattern-library
+│   └── {category-name}
+│       └── {pattern-name}
+│           ├── discovery
+│           │   ├── documents
+│           │   │   ├── ...
+│           │   │   └── ...
+│           │   ├── img
+│           │   │   ├── {pattern-name}-{variation-name}.png
+│           │   │   ├── {pattern-name}-{variation-name}-callout.png
+│           │   │   └── ...
+│           │   └── discovery.md
+│           ├── design
+│           │   ├── documents
+│           │   │   ├── ...
+│           │   │   └── ...
+│           │   ├── img
+│           │   │   ├── {pattern-name}-{variation-name}.png
+│           │   │   ├── {pattern-name}-{variation-name}-callout.png
+│           │   │   └── ...
+│           │   ├── design.md
+│           │   └── overview.md
+│           ├── usability-testing
+│           │   ├── documents
+│           │   │   ├── ...
+│           │   │   └── ...
+│           │   └── usability-testing.md
+│           └── site.md
+
+...
+```
+
+All folder and markdown file names should be in lower case with dashes in place of spaces.
+Image file names should include the name of the pattern and, if possible, the defining feature of the image. Most importantly, however is that the name is descriptive and not something like "image13copy.png" Source files for all images used in the pattern library should be stored in the "design/documents" folder for the pattern in question.  This will allow image files to be updated in the future, if needed.
+
+
+### 2. Commit (save) your changes
 
 When you add a new file to your repository or make a change, you need to stage, commit, and push that change to your remote repository.
 
-1. Click on the `Commit` button in the toolbar. Commit is like saving a version of one or more files.
+1. Click on the `Commit`icon, in the toolbar. Commit is like saving a version of one or more files.
 2. The number next to the "file status", indicates the number of changes.
 
   ![Committing changes](img/workflow3.png)
 
-3. In the bottom pane of the screen, check the boxes next to any changed files that you would like to include, when you commit your files. (selecting the `Unstaged files` checkbox, will automatically select all files.) Selected files will move from `Unstaged files` into `Staged files`
+### 3. Select the changes
+1. In the bottom pane of the screen, under "Unstaged", check the boxes next to any changed files that you would like to include, when you commit your files. (selecting the `Unstaged files` checkbox, will automatically select all files.) Selected files will move from `Unstaged files` into `Staged files`.
 
   ![Staging files](img/workflow5.png)
 
-4. Add a description (usually 55 characters or fewer) of your edits.
-5. Click the `Commit`
+2. Add a description (usually 55 characters or fewer) of your edits, for the Commit.
+3. Click the `Commit` button, to commit all stages changes.
 
-### Push your changes
+### 4. Push your changes
 
-1. Click the `Push` button to push your committed changes.
+1. Click the `Push` icon, in the toolbar, to push your committed changes.
 
-This send your committed changes to the remote PatternFly-Design repo, so that others may access them.
+This sends your committed changes from your local repo, to the remote PatternFly-Design repo, so that others may access them.
 
   ![Pushing changes](img/workflow6.png)
 
-2. A modal will pop up, make sure `origin` is selected where it says `Push to repository` and select the branch you wish to push then click `OK`
+2. A modal will pop up, where it says `Push to repository, make sure `origin` is selected, and then select the branch you wish to push from. (the branch where you have made changes). 
+3. Click the `OK` button.
 
   ![Selecting a branch to push to](img/workflow7.png)
 
-3. You should then see that your local and remote (origin) repos are synchronized.
+4. You should then see that your local and remote (origin) repos are synchronized. The branch you are pushing from and your github github repository (origin/"branch") should be on the same line together, indicating they are in sync.
 
   ![Local and origin branches synchronized on the same commit](img/workflow8.png)
 
-### Create a Pull Request (submit your changes to Patternfly)
+### 5. Create a Pull Request (submit your changes to Patternfly)
+
+Whether you are making a change to an existing pattern or adding a new one, you will need to send a [pull request (PR)](https://help.github.com/articles/about-pull-requests/) written in [markdown](https://guides.github.com/features/mastering-markdown/) to the patternfly-design repo (If you can read this, you're already in the patternfly-design repo!). The PR will be a way for stakeholders to review, discuss, and refine the design with the goal of merging it as PatternFly documentation and making it viewable on patternfly.org. Design documents are living documents, therefore new PRs may be opened to add to or modify the documentation as necessary. 
+
 1. In the SourceTree menu bar, Go to `Repository > Create Pull Request`
 
   ![Creating a new pull request](img/workflow9.png)
@@ -68,4 +130,6 @@ This send your committed changes to the remote PatternFly-Design repo, so that o
 
   ![Creating a new pull request](img/workflow11.png)
 
-#### If you are comfortable with this process and want to work on multiple features simultaneously, [Read the multiple branches guide here](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches).
+### Working on more than one PatternFly contribution, at a time?
+
+#### If you are comfortable with this process and want to work on multiple features simultaneously, [Learn about Multiple Branches here](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches).

@@ -1,16 +1,24 @@
+## Get the tools and files you need to get started!
+
+To contribute to PatternFly you will need the following:
+* A GitHub account
+  First, you can register for a GitHub account on [GitHub](https://www.github.com)
+* SourceTree. This app is free and can be [downloaded here](https://www.sourcetreeapp.com)
+  This will be used for moving your working files from your desktop, to the PatternFly-Design repository, in GitHub.
+* Atom. This app is free and can be [downloaded here](https://atom.io/)
+  This is an editor that you can use to format your design content as a markdown file. Markdown, or .md file is the file format that you will need for your final design contribution, to be used when creating a pull request. This file will be used to display your contribution on the PatternFly website.
+* Design Resource Files. Resource Sketch and Balsamiq files, to get you up and running with PatternFly assets, can be found [here](https://github.com/patternfly/patternfly-design/tree/master/resources/templates)
+ 
 ## Setting up GitHub
 
 Setting up the GitHub environment, for PatternFly, is something you should only need to do once. 
 #### [For a visual diagram of this process, click here](https://github.com/patternfly/patternfly-design/wiki/Setup-Diagram)
 
-### Go to PatternFly-Design on GitHub
-
-1. First, you will need to register for an account on [GitHub](https://www.github.com) or sign in.
-1. [Go to the PatternFly-Design Repo on GitHub](https://www.github.com/patternfly/patternfly-design)
-
 ### Let's get Started
 
-1. Click on `Fork` in the top right
+1. Log into GitHub and [Go to the PatternFly-Design Repo on GitHub](https://www.github.com/patternfly/patternfly-design)
+
+2. Click on `Fork` in the top right
   - If it asks `Where should we fork this repository?`, you will want to fork it to your personal GitHub account, for example; `<yourgithubusername>/patternfly-design`.
 
   ![Creating a fork on GitHub](img/setup1.png)
