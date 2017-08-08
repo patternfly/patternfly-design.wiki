@@ -3,9 +3,9 @@
 To contribute to PatternFly you will need the following:
 * A **GitHub** account  
   First, you can register for a GitHub account on [GitHub](https://www.github.com)
-* **SourceTree** This app is free and can be [downloaded here].(https://www.sourcetreeapp.com)
+* **SourceTree** This app is free and can be [downloaded here.](https://www.sourcetreeapp.com)
   This will be used for moving your working files from your desktop, to the PatternFly-Design repository, in GitHub.
-* **Atom** This app is free and can be [downloaded here](https://atom.io/)
+* **Atom** This app is free and can be [downloaded here.](https://atom.io/)
   This is an editor that you can use to format your design content as a markdown file. Markdown, or .md file is the file format that you will need for your final design contribution, to be used when creating a pull request. This file will be used to display your contribution on the PatternFly website.
 * **Design Resource Files** Resource Sketch and Balsamiq files, to get you up and running with PatternFly assets, can be found [here](https://github.com/patternfly/patternfly-design/tree/master/resources/templates)
  
