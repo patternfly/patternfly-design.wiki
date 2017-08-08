@@ -31,7 +31,7 @@ Setting up the SourceTree environment, for use with the PatternFly-Design file r
 
 ### Connect an Account:
 1. [Download SourceTree](https://www.sourcetreeapp.com)
-1. Open the SourceTree App (create an account if necessary, or sign in with, a the SourceTree or Google account. Your JIRA account will not work.)
+1. Open the SourceTree App (create an account if necessary, or sign in with, a SourceTree or Google account. Your JIRA account will not work.)
 1. On the Connect an account page, select the account that you will use to connect to the PatternFly-Design repo, by choosing GitHub and sign in with your GitHub credentials, then click `Continue`
 
   ![Signing into Github from SourceTree](img/setup2.png)
