@@ -1,5 +1,7 @@
 Hello, we are glad you’re here! We need contributors to help PatternFly improve and grow. There are many ways to participate in the PatternFly community, from design concepts and ideas to code and research!
 
+If you have some time to contribute by grabbing a known issue, have an idea, or a pattern and want to create an issue, you can contribute!
+
 This page explains:
 
 * What is a PatternFly contribution?  
@@ -16,8 +18,6 @@ If you are new to GitHub and the contribution process, we've provided an overvie
 [Terminology](https://github.com/patternfly/patternfly-design/wiki/Terminology)
 
 **1. A proposal for a new pattern or an enhancement, to an existing pattern**
-
-If you have some time to contribute by grabbing a known issue, have an idea, or a pattern and want to create an issue, you can contribute!
 
 Start by opening a new GitHub issue, [here](https://github.com/patternfly/patternfly-design/issues), and labeling it as “Change Request” to modify an existing component or as “New Pattern” to propose something new. A design proposal may have many forms, but it should answer these questions:
 
