@@ -17,6 +17,8 @@ If you are new to GitHub and the contribution process, we've provided an overvie
 
 **1. A proposal for a new pattern or an enhancement, to an existing pattern**
 
+If you have some time to contribute by grabbing a known issue, have an idea, or have a pattern and want to create an issue, you can contribute!
+
 Start by opening a new GitHub issue, [here](https://github.com/patternfly/patternfly-design/issues), and labeling it as “Change Request” to modify an existing component or as “New Pattern” to propose something new. A design proposal may have many forms, but it should answer these questions:
 
 - What is the name of the design pattern or component (new or existing)?
