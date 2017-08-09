@@ -37,7 +37,7 @@ We recommend using Atom to edit .md files. You can reference the GitHub Markdown
     c. Rename the folder, as was specified on the GitHub issue, for this pattern.<br>
 3. Add and edit the relevant files and images, in this folder. Feel free to discard example and placeholder content, in these template files.
 
-Hint: When using the Atom editor, you can view your markdown changes, by navigating the main menu: Packages > Markdown Preview > Toggle Preview.
+**Hint:** When using the Atom editor, you can view your markdown changes, by navigating the main menu: Packages > Markdown Preview > Toggle Preview.
 
 ### Folder + File Structure  
 Files in this repository adhere to the following file structure
