@@ -130,7 +130,58 @@ Whether you are making a change to an existing pattern or adding a new one, you 
 
   ![Creating a new pull request](img/workflow11.png)
 
-
+...		
+```		
+		
+All folder and markdown file names should be in lower case with dashes in place of spaces.		
+Image file names should include the name of the pattern and, if possible, the defining feature of the image. Most importantly, however is that the name is descriptive and not something like "image13copy.png" Source files for all images used in the pattern library should be stored in the "design/documents" folder for the pattern in question.  This will allow image files to be updated in the future, if needed.		
+		
+### Posting to the site		
+Pages are posted to the site by adding a *site.md* file.  For new patterns, without any code samples, the *site.md* file looks like:		
+		
+```		
+---		
+layout: page-pattern		
+overview: pattern-library/{category-name}/{pattern-name}/design/overview.md		
+design: pattern-library/{category-name}/{pattern-name}/design/design.md		
+code: false		
+---		
+```		
+		
+Code samples can be added by changing the `code: false` to `code: true` (or simply deleting the line) and adding the following optional headers:		
+		
+```		
+code_html: false OR path/to/code.md		
+code_angular: false OR /path/to/patternfly.component.html		
+url-js-extra: ['path/to/script.js']		
+---		
+```		
+		
+For example, here is the *site.md* file for the masthead pattern:		
+```		
+---		
+layout: page-pattern		
+overview: pattern-library/application-framework/masthead/design/overview.md		
+design: pattern-library/application-framework/masthead/design/design.md		
+code: false		
+---		
+```		
+		
+#### Linking pattern implementations		
+		
+Pattern implementations host running examples of their implementation in standalone sites.  These implementations can be linked-to from the [design/status](www.patternfly.org/patternfly-design/status) page to show that the pattern has been implemented for a particular framework integration.  This link is added to the status page by modifying the _site.md_ file for a pattern.  By setting the YAML front matter attribute for each of the respective framework integrations, the status page will be updated accordingly:		
+		
+```		
+---		
+...		
+impl_jquery: https://rawgit.com/patternfly/patternfly/master-dist/dist/tests/...		
+impl_angular: https://www.patternfly.org/angular-patternfly/#/api/...		
+impl_ng: ...		
+impl_react: ...		
+impl_webcomponent: ...		
+impl_css: ...		
+---		
+```	
 
 ### Working on more than one PatternFly contribution, at a time?
 
