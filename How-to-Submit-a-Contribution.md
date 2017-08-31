@@ -16,7 +16,7 @@ There are 5, basic, ordered steps to remember when making a contribution.
 
 If you are comfortable with this process and want to work on multiple features simultaneously, [Learn about Multiple Branches here](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches).  
 
-or continue to the detailed instructions for a single contribution.
+  
 
 ## Detailed instructions for a single contribution:
 Follow these detailed guidelines, of the 5 basic steps, to learn how to submit a contribution.
