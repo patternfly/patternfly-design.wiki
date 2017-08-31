@@ -130,6 +130,10 @@ Whether you are making a change to an existing pattern or adding a new one, you 
 
   ![Creating a new pull request](img/workflow11.png)
 
+----
+(https://github.com/patternfly/patternfly-design/wiki/Branching-Diagram)
+---
+
 ### Working on more than one PatternFly contribution, at a time?
 
 #### If you are comfortable with this process and want to work on multiple features simultaneously, [Learn about Multiple Branches here](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches).
