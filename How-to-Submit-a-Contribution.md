@@ -12,7 +12,7 @@ There are 5, basic, ordered steps to remember when making a contribution.
 
 ## Making multiple PatternFly contributions and working on more than one at a time?
 
-#### If you are comfortable with this process and want to work on multiple features simultaneously, [Learn about Multiple Branches here](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches).
+If you are comfortable with this process and want to work on multiple features simultaneously, [Learn about Multiple Branches here](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches).
 
 
 ## Detailed steps for a single contribution:
