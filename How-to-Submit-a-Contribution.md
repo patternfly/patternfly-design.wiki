@@ -1,7 +1,7 @@
 Let's get started!
 
 
-## Making a single PatternFly contribution?:  
+## Making a single PatternFly contribution
 There are 5, basic, ordered steps to remember when making a contribution.
 
 1. Pull
@@ -12,7 +12,7 @@ There are 5, basic, ordered steps to remember when making a contribution.
 
 (scroll down for detailed instructions)
 
-### If you are making multiple PatternFly contributions and working on more than one at a time, follow these instructions:
+### Making multiple PatternFly contributions and working on more than one at a time
 
 If you are comfortable with this process and want to work on multiple features simultaneously, [Learn about Multiple Branches here](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches).  
 
