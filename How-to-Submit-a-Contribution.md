@@ -133,7 +133,7 @@ Whether you are making a change to an existing pattern or adding a new one, you 
 		
 	
 ### Posting to the site		
-Pages are posted to the site by adding a *site.md* file.  For new patterns, without any code samples, the *site.md* file looks like:		
+Pages are posted to the site by adding a *site.md* file.  The *site.md* file can be found in the folder you created, on the local copy of the PatternFly-Design site. For new patterns, without any code samples, the *site.md* file looks like:		
 		
 ```		
 ---		
