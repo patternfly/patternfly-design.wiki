@@ -145,10 +145,10 @@ design: pattern-library/{category-name}/{pattern-name}/design/design.md
 code: false		
 ---		
 ```		
-		
-If you have code for your design, the Code samples attribute in the site.md file, should be changed from  `code: false` to `code: true`.
-A design does not have to have code, to be a valid submission. If you do not have code for your design, leave the code attribute set to 'false’ and adding the following optional headers:			
-		
+
+A design does not have to have code, to be a valid submission. If you do not have code for your design, leave the code attribute set to 'false’ 		
+If you have code samples for your design, the Code attribute in the site.md file, should be changed from `code: false` to `code: true' and add the following optional headers:
+					
 ```		
 code_html: false OR path/to/code.md		
 code_angular: false OR /path/to/patternfly.component.html		
