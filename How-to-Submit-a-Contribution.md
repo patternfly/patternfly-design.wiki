@@ -133,9 +133,6 @@ Whether you are making a change to an existing pattern or adding a new one, you 
 ...		
 ```		
 		
-All folder and markdown file names should be in lower case with dashes in place of spaces.		
-Image file names should include the name of the pattern and, if possible, the defining feature of the image. Most importantly, however is that the name is descriptive and not something like "image13copy.png" Source files for all images used in the pattern library should be stored in the "design/documents" folder for the pattern in question.  This will allow image files to be updated in the future, if needed.		
-		
 ### Posting to the site		
 Pages are posted to the site by adding a *site.md* file.  For new patterns, without any code samples, the *site.md* file looks like:		
 		
