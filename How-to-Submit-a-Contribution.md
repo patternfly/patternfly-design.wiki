@@ -146,7 +146,7 @@ code: false
 ---		
 ```		
 
-A design does not have to have code, to be a valid submission. If you do not have code for your design, leave the code attribute set to 'false’ 		
+A design does not have to have code, to be a valid submission. If you do not have code for your design, leave the code attribute set to 'false’.  		
 If you have code samples for your design, the Code attribute in the site.md file, should be changed from `code: false` to `code: true' and add the following optional headers:
 					
 ```		
@@ -168,7 +168,8 @@ code: false
 		
 #### Linking pattern implementations		
 		
-Pattern implementations host running examples of their implementation in standalone sites.  These implementations can be linked-to from the [design/status](www.patternfly.org/patternfly-design/status) page to show that the pattern has been implemented for a particular framework integration.  This link is added to the status page by modifying the _site.md_ file for a pattern.  By setting the YAML front matter attribute for each of the respective framework integrations, the status page will be updated accordingly:		
+Pattern implementations host running examples of their implementation in standalone sites.  These implementations can be linked-to, from the [design/status](www.patternfly.org/patternfly-design/status) page, to show that the pattern has been implemented for a particular framework integration.  
+This link is added to the status page by modifying the _site.md_ file for a pattern.  By setting the YAML front matter attribute for each of the respective framework integrations, the status page will be updated accordingly:		
 		
 ```		
 ---		
