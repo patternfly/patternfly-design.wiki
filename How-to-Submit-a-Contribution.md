@@ -146,7 +146,8 @@ code: false
 ---		
 ```		
 		
-Code samples can be added by changing the `code: false` to `code: true` (or simply deleting the line) and adding the following optional headers:		
+If you have code for your design, the Code samples attribute in the site.md file, should be changed from  `code: false` to `code: true`.
+A design does not have to have code, to be a valid submission. If you do not have code for your design, leave the code attribute set to 'false’ and adding the following optional headers:			
 		
 ```		
 code_html: false OR path/to/code.md		
