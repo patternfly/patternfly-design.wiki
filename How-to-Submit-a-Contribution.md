@@ -130,9 +130,8 @@ Whether you are making a change to an existing pattern or adding a new one, you 
 
   ![Creating a new pull request](img/workflow11.png)
 
-...		
-```		
 		
+	
 ### Posting to the site		
 Pages are posted to the site by adding a *site.md* file.  For new patterns, without any code samples, the *site.md* file looks like:		
 		
