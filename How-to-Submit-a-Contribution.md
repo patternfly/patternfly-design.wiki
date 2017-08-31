@@ -146,7 +146,7 @@ code: false
 ---		
 ```		
 
-A design does not have to have code, to be a valid submission. If you do not have code for your design, leave the code attribute set to 'false’.  		
+A design does not have to have code, to be a valid submission. If you do not have code for your design, leave the code attribute set to 'false’.  
 If you have code samples for your design, the Code attribute in the site.md file, should be changed from `code: false` to `code: true' and add the following optional headers:
 					
 ```		
