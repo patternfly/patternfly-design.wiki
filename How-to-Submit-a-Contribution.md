@@ -1,7 +1,7 @@
 Let's get started!
 
 
-## Making a single contribution?:  
+## Making a single PatternFly contribution?:  
 There are 5, basic, ordered steps to remember when making a contribution.
 
 1. Pull
