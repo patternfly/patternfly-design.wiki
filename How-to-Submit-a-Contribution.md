@@ -8,7 +8,7 @@ There are 5, basic, ordered steps to remember when making a contribution.
 2. Commit
 3. Select
 4. Push
-5. Create Pull Request  
+5. Create Pull Request
 (scroll down for detailed instructions)
 
 ### If you are making multiple PatternFly contributions and working on more than one at a time, follow these instructions:
