@@ -175,6 +175,8 @@ url-js-extra: ['path/to/script.js']
 			
 		
 #### Linking pattern implementations		
+
+If your pattern does have code, also include the following attributes for implementation of the pattern, in your *site.md* file.
 		
 Pattern implementations host running examples of their implementation in standalone sites.  These implementations can be linked-to, from the [design/status](www.patternfly.org/patternfly-design/status) page, to show that the pattern has been implemented for a particular framework integration.  
 This link is added to the status page by modifying the _site.md_ file for a pattern.  By setting the YAML front matter attribute for each of the respective framework integrations, the status page will be updated accordingly:		
