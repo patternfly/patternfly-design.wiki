@@ -144,6 +144,20 @@ Whether you are making a change to an existing pattern or adding a new one, you 
 ### Posting to the site		
 Pages are posted to the site using a *site.md* file.  The *site.md* file can be found in the local folder, of the PatternFly-Design site, that was created on your desktop, during the set up for contributions. 
 
+The *site.md* file contains the location or path of your files, in the PatternFly directory, and is where you identify and provide information, if your pattern also had code.
+
+For example, here is the *site.md* file for the masthead pattern, where the location or path is specified:		
+```		
+---		
+layout: page-pattern		
+overview: pattern-library/application-framework/masthead/design/overview.md		
+design: pattern-library/application-framework/masthead/design/design.md		
+code: false		
+---		
+```
+
+#### If this pattern does not have code  
+
 For new patterns, without any code samples, the *site.md* file looks like:		
 		
 ```		
@@ -154,16 +168,11 @@ design: pattern-library/{category-name}/{pattern-name}/design/design.md
 code: false		
 ---		
 ```		
-For example, here is the *site.md* file for the masthead pattern, where the location or path is specified:		
-```		
----		
-layout: page-pattern		
-overview: pattern-library/application-framework/masthead/design/overview.md		
-design: pattern-library/application-framework/masthead/design/design.md		
-code: false		
----		
-```	
+	
 * A design does not have to have code, to be a valid submission. If you do not have code for your design, leave the code attribute set to 'false’.  
+
+#### If this pattern does have code  
+
 * If you have code samples for your design, the Code attribute in the site.md file, should be changed from `code: false` to `code: true' and add the following optional headers:
 					
 ```		
