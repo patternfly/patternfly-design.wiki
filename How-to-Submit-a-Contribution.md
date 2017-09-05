@@ -156,7 +156,7 @@ code: false
 ---		
 ```
 
-#### If this pattern does not have code  
+#### If this pattern does **not** have code  
 
 For new patterns, without any code samples, the *site.md* file looks like:		
 		
