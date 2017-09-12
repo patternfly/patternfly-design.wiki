@@ -173,7 +173,7 @@ code: false
 
 #### If this pattern does have code  
 
-* If you have code samples for your design, the Code attribute in the site.md file, should be changed from `code: false` to `code: true' and add the following optional headers:
+* If the code for your design has already been introduced to PatternFly, replace “code: false” with the appropriate paths for either or both, “code_html:” and “code_angular”.
 					
 ```		
 code_html: false OR path/to/code.md		
