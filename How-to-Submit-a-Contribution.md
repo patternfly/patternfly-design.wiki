@@ -20,7 +20,7 @@ If you are comfortable with this process and want to work on multiple features s
 
 Note: If you would like to make multiple PatternFly contributions at one time, we advise using multiple branches. Multiple branches allows you to submit multiple pull requests at a time, keeping contributions organized. [Learn about Multiple Branches here](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches).
 
-Single Contribution Instructions  
+##### Single Contribution Instructions  
 
 ### 1. Pull: always start by making sure the you have the latest files to work with.
 
