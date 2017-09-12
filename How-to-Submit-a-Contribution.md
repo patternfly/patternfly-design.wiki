@@ -181,7 +181,10 @@ code_angular: false OR /path/to/patternfly.component.html
 url-js-extra: ['path/to/script.js']		
 ---		
 ```		
-			
+Code for PatternFly can be accessed here:  
+
+[Angular Code](https://github.com/patternfly/angular-patternfly/tree/master-dist/dist/docs/partials/api)
+React Code 			
 		
 #### Linking pattern implementations		
 
