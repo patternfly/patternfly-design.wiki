@@ -182,10 +182,9 @@ code_angular: false OR /path/to/patternfly.component.html
 url-js-extra: ['path/to/script.js']		
 ---		
 ```		
-
-[Find the path for patternfly-core html code examples.](https://github.com/patternfly/patternfly-org/tree/master/source/_includes/code)
-
-[Find the path for angular-patternfly code examples.](https://github.com/patternfly/angular-patternfly/tree/master-dist/dist/docs/partials/api)		
+You can find the path for code examples here: 
+* [patternfly-core html](https://github.com/patternfly/patternfly-org/tree/master/source/_includes/code)
+* [angular-patternfly](https://github.com/patternfly/angular-patternfly/tree/master-dist/dist/docs/partials/api)		
 		
 #### Linking pattern implementations		
 
