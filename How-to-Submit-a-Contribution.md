@@ -190,14 +190,14 @@ You can find the paths for PatternFly code examples here:
 
 If your pattern does have code, also include the following attributes for implementation of the pattern, in your *site.md* file.
 		
-Pattern implementations host running examples of their implementation in standalone sites.  These implementations can be linked-to, from the [design/status](www.patternfly.org/patternfly-design/status) page, to show that the pattern has been implemented for a particular framework integration.  
+Pattern implementations host running examples of their implementation in standalone sites, referred to as showcases.  These implementations can be linked-to, from the [design/status](www.patternfly.org/patternfly-design/status) page, to show that the pattern has been implemented for a particular framework integration.  
 
-You can find the PatternFly JS implementations on the various showcases: 
-* patternfly-jquery: https://rawgit.com/patternfly/patternfly/master-dist/dist/tests/
-* angular-patternfly: http://www.patternfly.org/angular-patternfly/#/api
-* patternfly-ng: https://rawgit.com/patternfly/patternfly-ng/master-dist/dist-demo/
-* patternfly-react: https://rawgit.com/patternfly/patternfly-react/gh-pages/index.html
-* patternfly-webcomponents: https://patternfly-webcomponents.github.io/
+You can find the showcases with the various PatternFly JS implementations here: 
+* [patternfly-jquery showcase](https://rawgit.com/patternfly/patternfly/master-dist/dist/tests/)
+* [angular-patternfly showcase](http://www.patternfly.org/angular-patternfly/#/api)
+* [patternfly-ng showcase](https://rawgit.com/patternfly/patternfly-ng/master-dist/dist-demo/)
+* [patternfly-react showcase](https://rawgit.com/patternfly/patternfly-react/gh-pages/index.html)
+* [patternfly-webcomponents showcase](https://patternfly-webcomponents.github.io/)
 
 This link is added to the status page by modifying the _site.md_ file for a pattern.  By setting the YAML front matter attribute for each of the respective framework integrations, the status page will be updated accordingly:		
 		
