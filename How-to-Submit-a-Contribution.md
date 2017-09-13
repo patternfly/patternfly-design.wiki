@@ -138,7 +138,8 @@ Whether you are making a change to an existing pattern or adding a new one, you 
 3. Click Create Pull Request on Web. SourceTree will open a browser window on GitHub for you.
 4. Click `Create a Pull Request`, add a comment if relevant.
 
-  ![Creating a new pull request](img/workflow11.png)
+  ![Creating a new pull request](img/workflow11.png)  
+
 
 		
 	
