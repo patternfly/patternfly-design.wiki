@@ -142,7 +142,8 @@ Whether you are making a change to an existing pattern or adding a new one, you 
 
 		
 	
-### Posting your contribution to the site		
+### Posting your contribution to the PatternFly.org website  
+		
 You can post pages to the patternfly.org by introducing a *site.md* file.  The *site.md* file can be found in the local folder, of the patternfly-design repo, that was created on your desktop, during the set up for contributions. 
 
 The *site.md* file specifies the path of your files in the patternfly-design directory, and is where you identify and provide information, if your pattern also had code.
