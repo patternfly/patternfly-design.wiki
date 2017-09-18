@@ -10,15 +10,15 @@ There are 5, basic, ordered steps to remember when making a contribution.
 4. Push
 5. Create Pull Request  
 
-### Detailed instructions for a single contribution:  
+### Making a single PatternFly contribution:  
 
 A single contribution, is the most straight forward method of contributing, and is a great place to begin, if this is your first time contributing to PatternFly. There are 5 basic steps to a single contribution and to learn how to submit a contribution, scroll down to see the detailed instruction.
 
-### Making multiple PatternFly contributions and working on more than one at a time
+### Making multiple PatternFly contributions and working on more than one contribution, at a time
 
 If you would like to make multiple PatternFly contributions at one time, we advise using multiple branches. Multiple branches allows you to submit multiple pull requests at a time, keeping contributions organized. [Learn about Multiple Branches here](https://github.com/patternfly/patternfly-design/wiki/Multiple-Branches).
 
-### Single Contribution Instructions  
+### Single Contribution Detailed Instructions  
 
 ### 1. Pull: always start by making sure the you have the latest files to work with.
 
