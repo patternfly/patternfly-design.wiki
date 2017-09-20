@@ -195,11 +195,12 @@ If your pattern does have code, also include the following attributes for implem
 Pattern implementations host running examples of their implementation in standalone sites, referred to as showcases.  These implementations can be linked-to, from the [design/status](www.patternfly.org/patternfly-design/status) page, to show that the pattern has been implemented for a particular framework integration.  
 
 You can find the showcases with the various PatternFly JS implementations here: 
-* [patternfly-jquery showcase](https://rawgit.com/patternfly/patternfly/master-dist/dist/tests/)
-* [angular-patternfly showcase](http://www.patternfly.org/angular-patternfly/#/api)
-* [patternfly-ng showcase](https://rawgit.com/patternfly/patternfly-ng/master-dist/dist-demo/)
-* [patternfly-react showcase](https://rawgit.com/patternfly/patternfly-react/gh-pages/index.html)
-* [patternfly-webcomponents showcase](https://patternfly-webcomponents.github.io/)
+* [patternfly-jquery showcase]<a href="https://rawgit.com/patternfly/patternfly/master-dist/dist/tests/</a>
+* [angular-patternfly showcase]<a href="http://www.patternfly.org/angular-patternfly/#/api</a>
+* [patternfly-ng showcase]<a href="https://rawgit.com/patternfly/patternfly-ng/master-dist/dist-demo/</a>
+* [patternfly-react showcase]<a href="https://rawgit.com/patternfly/patternfly-react/gh-pages/index.html</a>
+* [patternfly-webcomponents showcase]<a href="https://patternfly-webcomponents.github.io/</a>
+
 
 This link is added to the status page by modifying the _site.md_ file for a pattern.  By setting the YAML front matter attribute for each of the respective framework integrations, the status page will be updated accordingly:		
 		
