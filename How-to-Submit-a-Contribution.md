@@ -195,7 +195,7 @@ If your pattern does have code, also include the following attributes for implem
 Pattern implementations host running examples of their implementation in standalone sites, referred to as showcases.  These implementations can be linked-to, from the [design/status](www.patternfly.org/patternfly-design/status) page, to show that the pattern has been implemented for a particular framework integration.  
 
 You can find the showcases with the various PatternFly JS implementations here: 
-* <a href="https://rawgit.com/patternfly/patternfly/master-dist/dist/tests/target="_blank">patternfly-jquery showcase</a>
+* <a href="https://rawgit.com/patternfly/patternfly/master-dist/dist/tests/" target="_blank">patternfly-jquery showcase</a>
 * [angular-patternfly showcase]<a href="http://www.patternfly.org/angular-patternfly/#/api</a>
 * [patternfly-ng showcase]<a href="https://rawgit.com/patternfly/patternfly-ng/master-dist/dist-demo/</a>
 * [patternfly-react showcase]<a href="https://rawgit.com/patternfly/patternfly-react/gh-pages/index.html</a>
