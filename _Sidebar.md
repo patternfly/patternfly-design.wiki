@@ -1,4 +1,4 @@
-* [[Design Contributor's Guide]]
+* [[Home]]
 * [[Basic GitHub Concepts]]
 
 **First Time Setup for Contributions**
