@@ -1,20 +1,19 @@
 ## Get the tools and files you need to get started!
 
 To contribute to PatternFly you will need the following:
-* A **GitHub** account  
-  First, you can register for a GitHub account on [GitHub](https://www.github.com)
+* A **GitHub** account.  You can register for a GitHub account on [GitHub](https://www.github.com). If you are new to GitHub, take some time to read the GitHub Guides to learn about tasks you’ll commonly do as a contributor like creating issues and submitting pull requests. 
 * **SourceTree** This app is free and can be [downloaded here.](https://www.sourcetreeapp.com)
-  This will be used for moving your working files from your desktop, to the PatternFly-Design repository, in GitHub.
-* **Atom** This app is free and can be [downloaded here.](https://atom.io/)
-  This is an editor that you can use to format your design content as a markdown file. Markdown, or .md file is the file format that you will need for your final design contribution, to be used when creating a pull request. This file will be used to display your contribution on the PatternFly website.
-* **Design Resource Files** Resource Sketch and Balsamiq files, to get you up and running with PatternFly assets, can be found [here](https://github.com/patternfly/patternfly-design/tree/master/resources/templates)
+  This will be used for synchronizing your working files on your desktop computer to the online PatternFly-Design repository in GitHub. Note that SourceTree is the tool that we recommend for this purpose, but there are alternatives. Some contributors have had success using the [Git command line iterface](https://git-scm.com/book/en/v2/Getting-Started-The-Command-Line) or an alternative tool called [GitKraken](https://www.gitkraken.com/) for managing their local repo.
+* A text editor application. We recommend using **Atom**. This app is free and can be [downloaded here.](https://atom.io/)
+  This is an editor that you can use to format your design content as a markdown file. All PatternFly documentation is written in [Markdown](https://en.wikipedia.org/wiki/Markdown) (.md file). This is a simple text formatting language that is widely used for authoring text based web content.
+* A graphical editor capable of creating high-fidelity UI mockups. We recommend using [Sketch](https://www.sketchapp.com/) with the **PatternFly Design Kit**. This is a custom Sketch Library and template that should be used for creating high-fidelity design mockups. The PatternFly Design Kit can be [downloaded or cloned here](https://github.com/patternfly/patternfly-design-kit).
  
 ## Setting up GitHub
 
-Setting up the GitHub environment, for PatternFly, is something you should only need to do once. 
+Setting up the GitHub environment for PatternFly is something you should only need to do once. 
 #### [For a visual diagram of this process, click here](https://github.com/patternfly/patternfly-design/wiki/Setup-Diagram)
 
-### Let's get Started
+### Get Started by Forking PatternFly-Design
 
 1. Log into GitHub and [Go to the PatternFly-Design Repo on GitHub](https://www.github.com/patternfly/patternfly-design)
 
@@ -23,20 +22,18 @@ Setting up the GitHub environment, for PatternFly, is something you should only 
 
   ![Creating a fork on GitHub](img/setup1.png)
 
-Great, you should now be ready to use GitHub with the PatternFly-Design repo!  
 
+### Set up SourceTree
+Next, set up SourceTree to manage a local copy of your repo.
 
-## Setting up SourceTree
-Setting up the SourceTree environment, for use with the PatternFly-Design file repository (or repo), in GitHub, is something you should only need to do once.
-
-### Connect an Account:
+#### Connect an Account:
 1. [Download SourceTree](https://www.sourcetreeapp.com)
 2. Open the SourceTree App (create an account if necessary, or sign in with, a SourceTree or Google account. Your JIRA account will not work.)
 3. On the Connect an account page, select the account that you will use to connect to the PatternFly-Design repo, by choosing GitHub and sign in with your GitHub credentials, then click the `Continue` button.
 
   ![Signing into Github from SourceTree](img/setup2.png)
 
-### Create a copy of the PatternFly-Design repo to your desktop
+#### Create a copy of the PatternFly-Design repo to your desktop
 1. On the Clone a repository page, scroll until you see the line named `<yourgithubusername>/patternfly-design` and select it.
 2. In the Destination field, type or browse for the desktop folder, in which you would like to store your local copy of patternfly-design. (This will create a local copy of the patternfly-design assets, on your desktop.) Now, click the `Clone` button.
 
