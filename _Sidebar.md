@@ -1,5 +1,4 @@
 * [[Home]]
-* [[Basic GitHub Concepts]]
 
 **First Time Setup for Contributions**
 * [[How to Setup your Contribution Environment]]
