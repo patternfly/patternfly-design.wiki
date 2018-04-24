@@ -1,14 +1,12 @@
-
-
 Working with GitHub is easy once you understand a few basic concepts.
 
-## Upstream, Origin, and Local, Oh My!
+## Working with Repos
 
 To start, it's important to understand the repository (or repo) structure of GitHub and how you can work with it. To make changes to the design documentation, you must manage three copies of the repo:
 
-    An Upstream copy where approved documentation that displays on the website lives.
-    An Origin copy which lives in your personal GitHub account and is created by forking the upstream repo.
-    A Local copy which lives on your desktop machine and is created by cloning any remote repository.
+* An Upstream copy where approved documentation that displays on the website lives.
+* An Origin copy which lives in your personal GitHub account and is created by forking the upstream repo.
+* A Local copy which lives on your desktop machine and is created by cloning any remote repository.
 
 This diagram illustrates these three repos and how they are related.
 
@@ -28,24 +26,35 @@ For your reference some common terminology can be found below. Now that you have
 
 This is a list of common, Git-specific terms and how they apply to the PatternFly contribution process. Other organizations may not use these terms in exactly the same way.
 
-Repository: A special Git-enabled folder that can save and restore different versions of itself.
+**Branch:** A different version of a repository that contains a simultaneous but separate set of changes. Multiple branches are required in order to have multiple open pull requests.
 
-Clone: Copies a remote repository to your computer.
+**Clone:** Copies a remote repository to your computer.
 
-Fork: Creates a personal version of a public repository.
+**Fork:** Creates a personal version of a public repository.
 
-Upstream: The main project repository. All contributed work is stored here. (Stored on GitHub)
+**GitHub:** A website that hosts Git repositories and where a large number of open source projects are housed.
 
-Origin: Your version of a repository. Changes are restricted to your account until they are merged into the upstream repository. (Stored on GitHub)
+**Local:** A local copy of your origin repository. Commit and push your changes regularly to make sure that they are backed up.
 
-Local: A local copy of your origin repository. Commit and push your changes regularly to make sure that they are backed up.
+**Master:** The main branch of a repository. Generally, changes should not be made on this branch unless you are absolutely sure that you will not want to submit a second pull request until your first one is merged.
 
-Master: The main branch of a repository. Generally, changes should not be made on this branch unless you are absolutely sure that you will not want to submit a second pull request until your first one is merged.
+**Merge:** Combines together two different versions of a repository, incorporating both of their changes into the end result.
 
-Branch: A different version of a repository that contains a simultaneous but separate set of changes. Multiple branches are required in order to have multiple open pull requests.
+**Origin:** Your version of a repository. Changes are restricted to your account until they are merged into the upstream repository. (Stored on GitHub)
 
-Pull Request (PR): A request to incorporate your changes into a repository to which you do not have write permissions. Only a single pull request can be open from a single branch at a time.
+**Pull Request (PR):** A request to incorporate your changes into a repository to which you do not have write permissions. Only a single pull request can be open from a single branch at a time.
 
-Merge: Combines together two different versions of a repository, incorporating both of their changes into the end result.
+**Repository:** A special Git-enabled folder that can save and restore different versions of itself.
 
-GitHub: A website that hosts Git repositories and where a large number of open source projects are housed.
+**Upstream:** The main project repository. All contributed work is stored here. (Stored on GitHub)
+
+
+
+
+
+
+
+
+
+
+
