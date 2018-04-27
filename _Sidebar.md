@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Understanding GitHub Concepts]]
 
 **First Time Setup for Contributions**
 * [[How to Setup your Contribution Environment]]
@@ -8,7 +9,5 @@
 **Contributing**
 * [[How to Submit a Contribution]]
   * [[Contribution Diagram]]
-
-**Advanced Techniques**
 * [[Multiple Branches]]
   * [[Branching Diagram]]

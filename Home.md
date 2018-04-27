@@ -16,7 +16,7 @@ There are many ways you can contribute to PatternFly design. You can contribute 
 ## How to Make a Contribution
 
 We use GitHub to manage contributions to PatternFly.  
-If you don’t know how to contribute, using GitHub, don’t worry! We are aware that GitHub was created by and for developers. That’s why we’ve created guides, to get you up and running. If you need additional help, [contact us](https://www.patternfly.org/get-started/contribute/#contact-us).
+If you don’t know how to contribute, using GitHub, don’t worry! We are aware that GitHub was created by and for developers. That’s why we’ve created guides, to get you up and running. You may want to start by familiarizing yourself with some basic GitHub concepts and terminology. If you need additional help, [contact us](https://www.patternfly.org/get-started/contribute/#contact-us).
 
 - [How to Setup your Contribution Environment](https://github.com/patternfly/patternfly-design/wiki/How-to-Setup-your-Contribution-Environment)
   - [Setup diagram](https://github.com/patternfly/patternfly-design/wiki/Setup-Diagram)
