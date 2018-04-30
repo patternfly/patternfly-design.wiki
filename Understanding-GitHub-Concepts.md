@@ -22,7 +22,7 @@ At this point your edits are only visible to you and you must create a pull requ
 
 It's not uncommon to be working on multiple feature updates at one time. That's where branching comes in. By creating a feature branch of your local repo you are allowing separate changes to be isolated from each other. We recommend that you always create a new branch when starting work on a feature or issue that you plan to address. This will allow you to submit one set of changes while continuing to work on another without combining these all into a single request.
 
-For your reference some common terminology can be found below. Now that you have been introduced to some high level concepts, let's take a look at [how to set up your contribution environment](how to set up your contribution environment).
+For your reference some common terminology can be found below. Now that you have been introduced to some high level concepts, let's take a look at [how to set up your contribution environment](How-to-Setup-your-Contribution-Environment).
 
 ## Terminology
 
