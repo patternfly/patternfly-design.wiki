@@ -16,7 +16,7 @@ What better way to show that with a few examples? These are lower-quality displa
 
 2. Adobe Illustrator is a better overall vector drawing tool compared to Sketch. That’s why we recommend drawing in Illustrator and just pasting the final vector shape into a Sketch file at the end for export.
 
-3. Generally start on a 16 x 16 unit artboard where each unit in the artboard is 64px square. This gives us a starting point artboard size of 1024px wide X 1024px tall.
+3. Generally start on a 16 x 16 unit artboard where each unit in the artboard is 64px square. This gives us a starting point artboard size of 1024px wide x 1024px tall.
 
 4. **The artboard should always be 1024px tall.** In some cases (depending on the design), the width of the icon may be wider or narrower than 1024px. Reference table for artboard units/pixel equivalents:
 
@@ -37,11 +37,11 @@ What better way to show that with a few examples? These are lower-quality displa
 |13|832|
 |14|896|
 |15|960|
-|**16**|**1024 Always this height**|
-|17|1088 Wider than standard|
-|18|1152 Wider than standard|
-|19|1216 Wider than standard|
-|20|1280 Wider than standard|
+|**16**|**1024 - always this height**|
+|17|1088 - wider than standard|
+|18|1152 - wider than standard|
+|19|1216 - wider than standard|
+|20|1280 - wider than standard|
 
 
 ### Grid setup and usage
@@ -54,7 +54,7 @@ One of the most important technical aspects when designing icons is aligning vec
 3. **Command-“** to show the grid.
 Note: Each dark grid line is a multiple of 64px while each light gridline is a multiple of 16
 
-Your 1024px X 1024px artboard should look like this @ 50%. Darker lines represent each of the 16 units (@64px) while the lighter lines represent the 4 x 16px subdivisions within each grid unit:
+Your 1024px x 1024px artboard should look like this @ 50%. Darker lines represent each of the 16 units (@64px) while the lighter lines represent the 4 x 16px subdivisions within each grid unit:
 
 <img src="./img/custom-icons/grid-setup.png" alt="example of artboard setup"/>
 
@@ -133,7 +133,7 @@ Once you have finished with the icon in Illustrator:
 6. **Select > All** (command-A), then **Edit > Copy** (command-C) everything.
 
 ### Working in the Icon Exporter file
-1. Download and open the [**Icon Exporter.sketch** file](./assets/icon-exporter.sketch). The artboards are listed in alphabetical order in the layer panel and on the canvas where all the artboards live.
+1. Download and open the [**Icon Exporter.sketch**](./assets/icon-exporter.sketch) file. The artboards are listed in alphabetical order in the layer panel and on the canvas where all the artboards live.
 
 2. In layer panel, select the artboard that will alphabetically appear **after your new icon**.
 
@@ -166,6 +166,6 @@ Once you have finished with the icon in Illustrator:
 
 2. Choose your destination and click **Save**.
 
-3. Provide the newly created SVG to development for integration into the PatternFly custom font by opening an issue in the `patternfly` repo on GitHub and attaching your file. The placement you established on the canvas should be preserved when they bring the SVG path code into the JSON file.
+3. Provide the newly created SVG to development for integration into the PatternFly custom font by opening an issue in the [patternfly](https://github.com/patternfly/patternfly repo on GitHub and attaching your file. The placement you established on the canvas should be preserved when they bring the SVG path code into the JSON file.
 
 4. Save the Icon Exporter.sketch file and upload it back to the source folder (be sure it uploads as a revision, not a separate file so we have a running history of changes)
