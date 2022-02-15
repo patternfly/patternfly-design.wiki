@@ -166,6 +166,6 @@ Once you have finished with the icon in Illustrator:
 
 2. Choose your destination and click **Save**.
 
-3. Provide the newly created SVG to development for integration into the PatternFly custom font by opening an issue in the [patternfly](https://github.com/patternfly/patternfly repo on GitHub and attaching your file. The placement you established on the canvas should be preserved when they bring the SVG path code into the JSON file.
+3. Provide the newly created SVG to development for integration into the PatternFly custom font by opening an issue in the [patternfly](https://github.com/patternfly/patternfly) repo on GitHub and attaching your file. The placement you established on the canvas should be preserved when they bring the SVG path code into the JSON file.
 
 4. Save the Icon Exporter.sketch file and upload it back to the source folder (be sure it uploads as a revision, not a separate file so we have a running history of changes)
