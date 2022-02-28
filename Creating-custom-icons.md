@@ -168,7 +168,7 @@ Once you have finished with the icon in Illustrator:
 
 3. Provide the newly created SVG to development for integration into the PatternFly custom font by opening an issue in the [patternfly](https://github.com/patternfly/patternfly) repo on GitHub and attaching your file. The placement you established on the canvas should be preserved when they bring the SVG path code into the JSON file.
 
-4. Update the `Icon Exporter.sketch` master file and the master `patternfly-icons` source stored in the [patternfly-design](https://github.com/patternfly/patternfly-design) repo on GitHub by opening a new pull request (PR) to update the `/resources/patternfly-icons-svgs` folder. This folder contains two files which should be updated by a single PR:
+4. Update the `Icon Exporter.sketch` master file and the new icon to the [patternfly-design](https://github.com/patternfly/patternfly-design) repo on GitHub by opening a new pull request (PR) to update the `/resources/patternfly-icons-svgs` folder. This folder contains two files which should be updated by a single PR:
 
 * `icon-exporter.sketch` - the Icon Exporter file described above
 * `patternfly-icons.zip` - the downloadable zip file linked to patternfly.org
