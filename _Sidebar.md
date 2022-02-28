@@ -1,12 +1,13 @@
 * [[Home]]
 * [[Understanding GitHub Concepts]]
+* [[Creating Custom Icons]]
 
-**First Time Setup for Contributions**
+**GitrHub - First Time Setup for Contributions**
 * [[How to Setup your Contribution Environment]]
   * [[Setup Diagram]]
 
 
-**Contributing**
+**Contributing using GitHub**
 * [[How to Submit a Contribution]]
   * [[Contribution Diagram]]
 * [[Multiple Branches]]
