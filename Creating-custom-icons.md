@@ -133,7 +133,7 @@ Once you have finished with the icon in Illustrator:
 6. **Select > All** (command-A), then **Edit > Copy** (command-C) everything.
 
 ### Working in the Icon Exporter file
-1. Download and open the [**Icon Exporter.sketch**](./assets/icon-exporter.sketch) file. The artboards are listed in alphabetical order in the layer panel and on the canvas where all the artboards live.
+1. Download and open the [**Icon Exporter.sketch**](https://github.com/patternfly/patternfly-design/resources/patternfly-icon-svgs/icon-exporter.sketch) file. The artboards are listed in alphabetical order in the layer panel and on the canvas where all the artboards live.
 
 2. In layer panel, select the artboard that will alphabetically appear **after your new icon**.
 
@@ -168,4 +168,9 @@ Once you have finished with the icon in Illustrator:
 
 3. Provide the newly created SVG to development for integration into the PatternFly custom font by opening an issue in the [patternfly](https://github.com/patternfly/patternfly) repo on GitHub and attaching your file. The placement you established on the canvas should be preserved when they bring the SVG path code into the JSON file.
 
-4. Save the Icon Exporter.sketch file and upload it back to the source folder (be sure it uploads as a revision, not a separate file so we have a running history of changes)
+4. Update the `Icon Exporter.sketch` master file and the master `patternfly-icons` source stored in the [patternfly-design](https://github.com/patternfly/patternfly-design) repo on GitHub by opening a new pull request (PR) to update the `/resources/patternfly-icons-svgs` folder. This folder contains two files which should be updated by a single PR:
+
+* `icon-exporter.sketch` - the Icon Exporter file described above
+* `patternfly-icons.zip` - the downloadable zip file linked to patternfly.org
+
+To update the .zip file, simply add your new icon to the `/resources/patternfly-icon-svgs/patternfly-icons` folder, re-zip the folder, and replace the old `patternfly-icons.zip` file. Once your PR is merged, the patternfly-design repo will be updated to include your latest changes.
