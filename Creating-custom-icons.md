@@ -133,7 +133,7 @@ Once you have finished with the icon in Illustrator:
 6. **Select > All** (command-A), then **Edit > Copy** (command-C) everything.
 
 ### Working in the Icon Exporter file
-1. Download and open the [**Icon Exporter.sketch**](https://github.com/patternfly/patternfly-design/resources/patternfly-icon-svgs/icon-exporter.sketch) file. The artboards are listed in alphabetical order in the layer panel and on the canvas where all the artboards live.
+1. Download and open the [**Icon Exporter.sketch**](https://github.com/patternfly/patternfly-design/blob/master/resources/patternfly-icon-svgs/icon-exporter.sketch) file. The artboards are listed in alphabetical order in the layer panel and on the canvas where all the artboards live.
 
 2. In layer panel, select the artboard that will alphabetically appear **after your new icon**.
 
