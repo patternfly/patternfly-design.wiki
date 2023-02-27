@@ -1,6 +1,6 @@
 As part of the PatternFly design sprint, you will be tasked with designing a component, enhancement or demo. The main task requires you come up with a design, iterate on it, and ultimately deliver a set of mocks and corresponding specs for implementation.
 
-## # Part 1: Come up with a design and create preliminary mocks
+## Part 1: Come up with a design and create preliminary mocks
 
 There are many things you can do to help you come up with a design, including the following:
 * Looking at how other design libraries address the issue (for example, [Carbon](https://carbondesignsystem.com/) and [Material design](https://m3.material.io/))
@@ -58,7 +58,7 @@ Once you have all of this, you should comment on the design issue, with the fina
 
 **If your design issue is more complicated**, it is helpful to link to a mockup file in Sketch Cloud to show interactions, added descriptions, and specs all in one place.
 
-## Part 5 [PatternFly Design Lead's reponsbility]: Add mock to core issue
+## Part 5 [PatternFly Design Lead's responsibility]: Add mock to core issue
 
 Once your issue is ready the PF Design Lead will create a core issue for it, and will ensure that the link to your design is included in the core issue - and that the core issue is linked to the design issue. He will also ensure that the dev knows you were the one to work on the issue so that you can be contacted for any needed clarifications.
 
