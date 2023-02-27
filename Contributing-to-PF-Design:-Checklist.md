@@ -48,7 +48,7 @@ Below is a checklist for creating effective mocks and corresponding specs. Note 
       _Unsure what variable you used? Check the Sketch layer style selected. Otherwise, compare the HEX Value to the color list to find the correct variable. Try not to just put the HEX Value - devs use variables not HEX values._
 
 **Tips for creating specked mocks:**
-If you are using Sketch, [Mary Shakshober](mailto:mshaksho@redhat.com) created a spec [Sketch Symbol library](https://www.sketch.com/s/b3c160d5-b942-428d-91e3-3606dd37757e) that you can use to add annotations to your mocks. You can add it to your Sketch and use the symbols in it to help create consistency around our handoff process.
+If you are using Sketch, you may use this [Sketch Symbol library](https://www.sketch.com/s/b3c160d5-b942-428d-91e3-3606dd37757e) that contains annotations that you can use to add specs to your mocks. Using this Sketch library and the symbols in it can help create consistency around our handoff process.
 
 ## Part 4: Comment on the issue with your mocks and specs
 
@@ -60,7 +60,7 @@ Once you have all of this, you should comment on the design issue, with the fina
 
 ## Part 5: [PatternFly Design Lead's responsibility] Add mock to core issue
 
-Once your issue is ready the PF Design Lead will create a core issue for it, and will ensure that the link to your design is included in the core issue - and that the core issue is linked to the design issue. He will also ensure that the dev knows you were the one to work on the issue so that you can be contacted for any needed clarifications.
+Once your issue is ready the PF Design Lead will create a core issue for it, and will ensure that the link to your design is included in the core issue - and that the core issue is linked to the design issue. They will also ensure that the dev knows you were the one to work on the issue so that you can be contacted for any needed clarifications.
 
 ## Spec examples
 * [Straightforward example](https://github.com/patternfly/patternfly/issues/3844)
