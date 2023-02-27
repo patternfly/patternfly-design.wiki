@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Understanding GitHub Concepts]]
 * [[Creating Custom Icons]]
-* [[Contributing to PF Design as a Designer: Checklist ]]
+* [[Contributing to PF Design: Checklist ]]
 
 **GitHub - First Time Setup for Contributions**
 * [[How to Setup your Contribution Environment]]
