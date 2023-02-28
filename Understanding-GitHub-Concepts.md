@@ -38,7 +38,7 @@ This is a list of common, Git-specific terms and how they apply to the PatternFl
 
 **Local:** A local copy of your origin repository. Commit and push your changes regularly to make sure that they are backed up.
 
-**Master:** The main branch of a repository. Generally, changes should not be made on this branch unless you are absolutely sure that you will not want to submit a second pull request until your first one is merged.
+**Main:** The main branch of a repository. Generally, changes should not be made on this branch unless you are absolutely sure that you will not want to submit a second pull request until your first one is merged.
 
 **Merge:** Combines together two different versions of a repository, incorporating both of their changes into the end result.
 
